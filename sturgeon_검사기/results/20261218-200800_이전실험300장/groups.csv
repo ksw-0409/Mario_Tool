@@ -1,0 +1,4 @@
+﻿group,maps,hard_checks,hard_passed,hard_rate,soft_items,soft_violations,soft_rate,mean_cols,mean_item,mean_enemy,mean_brick,mean_pipe,mean_block,mean_gap,mean_pits,mean_platforms,mean_platform_mean,mean_platform_gap_mean,mean_fall_zone_ratio,mean_path_moves
+상,100,100,87,0.87,0,0,,64.0,2.9,8.05,25.86,0.33,0.0,24.47,4.21,26.22,1.094,14.495,0.382,39.494
+중,100,100,100,1.0,0,0,,64.0,5.71,4.97,23.03,1.63,10.6,10.57,2.66,24.3,1.189,12.555,0.165,38.55
+하,100,100,100,1.0,0,0,,64.0,9.7,2.89,16.14,2.45,10.16,2.19,1.0,11.39,2.287,15.632,0.034,38.07

@@ -1,0 +1,19 @@
+{
+ "group": "6 한계",
+ "seed": 3,
+ "sample": "mario-1-1-clean.lvl",
+ "keepHeight": true,
+ "cols": 60,
+ "item": 0,
+ "enemy": 10,
+ "gap": 20,
+ "brick": 10,
+ "pipe": null,
+ "block": null,
+ "platformMin": 0,
+ "platformMax": 2,
+ "platformGap": 6,
+ "platformGapMax": 0,
+ "maxStep": null,
+ "safeStart": 2
+}

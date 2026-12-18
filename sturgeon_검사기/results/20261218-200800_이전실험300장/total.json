@@ -1,0 +1,12 @@
+{
+ "maps": 300,
+ "hard_checks": 300,
+ "hard_passed": 287,
+ "hard_rate": 0.9567,
+ "maps_all_hard_passed": 287,
+ "soft_items": 0,
+ "soft_violations": 0,
+ "soft_rate": "",
+ "hard_met": false,
+ "soft_met": ""
+}

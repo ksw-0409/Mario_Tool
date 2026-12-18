@@ -1,0 +1,2 @@
+﻿check,name,kind,maps,maps_passed,items,violations,rate,target,met
+reachable,클리어 가능,hard,300,287,300,13,0.9567,일치율 = 100%,False

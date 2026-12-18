@@ -1,0 +1,19 @@
+{
+ "group": "1 아주 쉬움",
+ "seed": 1,
+ "sample": "mario-1-1-clean.lvl",
+ "keepHeight": true,
+ "cols": 32,
+ "item": 8,
+ "enemy": 0,
+ "gap": 0,
+ "brick": 16,
+ "pipe": null,
+ "block": null,
+ "platformMin": 5,
+ "platformMax": 0,
+ "platformGap": 0,
+ "platformGapMax": 3,
+ "maxStep": null,
+ "safeStart": 8
+}

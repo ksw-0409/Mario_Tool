@@ -1,0 +1,22 @@
+{
+ "time": "2026-12-18 20:52:57",
+ "command": "check_maps.py maps/20261218-200500_기본40장 --out results/20261218-201900_기본40장 --overwrite",
+ "maps_input": [
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261218-200500_기본40장"
+ ],
+ "params": "맵마다 <이름>.params.json",
+ "unity": "",
+ "total": {
+  "maps": 40,
+  "hard_checks": 305,
+  "hard_passed": 305,
+  "hard_rate": 1.0,
+  "maps_all_hard_passed": 40,
+  "soft_items": 228,
+  "soft_violations": 6,
+  "soft_rate": 0.0263,
+  "hard_met": true,
+  "soft_met": true
+ },
+ "notices": []
+}

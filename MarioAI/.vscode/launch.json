@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ExperimentRunner",
+            "request": "launch",
+            "mainClass": "experiment.ExperimentRunner",
+            "projectName": "Mario-AI-Framework-master_e0bcbdf3",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "PlayLevel",
+            "request": "launch",
+            "mainClass": "PlayLevel",
+            "projectName": "Mario-AI-Framework-master_e0bcbdf3",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}

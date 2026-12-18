@@ -1,0 +1,19 @@
+{
+ "group": "발판 크고 촘촘",
+ "seed": 5,
+ "sample": "mario-1-1-clean.lvl",
+ "keepHeight": true,
+ "cols": 32,
+ "item": null,
+ "enemy": null,
+ "gap": null,
+ "brick": 16,
+ "pipe": null,
+ "block": null,
+ "platformMin": 5,
+ "platformMax": 0,
+ "platformGap": 0,
+ "platformGapMax": 3,
+ "maxStep": null,
+ "safeStart": 5
+}

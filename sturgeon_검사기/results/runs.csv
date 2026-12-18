@@ -1,0 +1,3 @@
+﻿folder,time,maps_input,maps,hard_rate,hard_met,soft_rate,soft_met,unity
+20261218-201900_기본40장,2026-12-18 20:52:57,maps/20261218-200500_기본40장,40,1.0,True,0.0263,True,
+20261218-200800_이전실험300장,2026-12-18 20:53:04,../MarioAI/levels/experiment/hard ../MarioAI/levels/experiment/medium ../MarioAI/levels/experiment/easy,300,0.9567,False,,,
