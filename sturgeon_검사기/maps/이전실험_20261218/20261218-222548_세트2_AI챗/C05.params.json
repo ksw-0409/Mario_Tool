@@ -1,0 +1,20 @@
+{
+ "group": "AI 챗",
+ "seed": 5,
+ "sample": "mario-1-1-clean.lvl",
+ "keepHeight": true,
+ "cols": 64,
+ "item": 2,
+ "enemy": 12,
+ "gap": 19,
+ "brick": 16,
+ "pipe": null,
+ "block": null,
+ "platformMin": 0,
+ "platformMax": 2,
+ "platformGap": 5,
+ "platformGapMax": 0,
+ "maxStep": 0,
+ "safeStart": 2,
+ "message": "아주 어려운 맵 만들어줘"
+}

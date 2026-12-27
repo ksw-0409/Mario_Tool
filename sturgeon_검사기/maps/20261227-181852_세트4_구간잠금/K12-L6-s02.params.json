@@ -1,0 +1,34 @@
+{
+ "group": "잠금 C 앞 12열 + 뒤쪽 위 16×9",
+ "seed": 102,
+ "sample": "mario-1-1-clean.lvl",
+ "keepHeight": true,
+ "cols": 64,
+ "item": 0,
+ "enemy": 13,
+ "gap": 21,
+ "brick": 14,
+ "pipe": null,
+ "block": null,
+ "platformMin": 0,
+ "platformMax": 2,
+ "platformGap": 6,
+ "platformGapMax": 0,
+ "maxStep": null,
+ "safeStart": 2,
+ "locks": [
+  [
+   1,
+   12,
+   1,
+   14
+  ],
+  [
+   49,
+   64,
+   1,
+   9
+  ]
+ ],
+ "lockSource": "L6-s02.lvl"
+}

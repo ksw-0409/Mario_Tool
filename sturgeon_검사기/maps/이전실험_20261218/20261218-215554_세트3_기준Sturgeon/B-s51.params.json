@@ -1,0 +1,19 @@
+{
+ "group": "기준 Sturgeon",
+ "seed": 51,
+ "sample": "mario-1-1-clean.lvl",
+ "keepHeight": false,
+ "cols": 64,
+ "item": null,
+ "enemy": null,
+ "gap": null,
+ "brick": null,
+ "pipe": null,
+ "block": null,
+ "platformMin": null,
+ "platformMax": null,
+ "platformGap": null,
+ "platformGapMax": null,
+ "maxStep": null,
+ "safeStart": 0
+}

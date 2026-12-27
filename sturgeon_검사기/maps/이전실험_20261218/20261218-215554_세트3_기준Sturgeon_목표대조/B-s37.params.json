@@ -1,0 +1,19 @@
+{
+ "group": "기준 vs 4 어려움",
+ "seed": 37,
+ "sample": "mario-1-1-clean.lvl",
+ "keepHeight": false,
+ "cols": 64,
+ "item": 4,
+ "enemy": 11,
+ "gap": 21,
+ "brick": 18,
+ "pipe": null,
+ "block": null,
+ "platformMin": 0,
+ "platformMax": 3,
+ "platformGap": 4,
+ "platformGapMax": 0,
+ "maxStep": null,
+ "safeStart": 4
+}
