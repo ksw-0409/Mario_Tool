@@ -1,0 +1,4 @@
+﻿group,maps,hard_checks,hard_passed,hard_rate,soft_items,soft_violations,soft_rate,mean_cols,mean_item,mean_enemy,mean_brick,mean_pipe,mean_block,mean_gap,mean_pits,mean_platforms,mean_platform_mean,mean_platform_gap_mean,mean_fall_zone_ratio,mean_path_moves
+잠금 A 앞쪽 16열,4,34,34,1.0,32,1,0.0312,64.0,8.5,6.75,23.5,1.25,31.0,12.0,2.75,10.5,3.498,6.68,0.188,40.0
+잠금 B 가운데 16열,4,34,34,1.0,48,1,0.0208,64.0,7.0,8.0,21.5,1.0,11.5,15.0,3.25,11.0,2.87,7.902,0.234,39.0
+잠금 C 앞 12열 + 뒤쪽 위 16×9,4,36,36,1.0,50,0,0.0,64.0,5.5,9.25,20.0,1.0,21.75,16.5,4.0,12.0,2.21,7.942,0.258,40.25

@@ -1,0 +1,13 @@
+﻿check,name,kind,maps,maps_passed,items,violations,rate,target,met
+width,맵 길이,hard,60,60,60,0,1.0,일치율 = 100%,True
+item,아이템 수,hard,60,0,60,60,0.0,일치율 = 100%,False
+enemy,적 수,hard,60,2,60,58,0.0333,일치율 = 100%,False
+brick,벽돌 수,hard,60,1,60,59,0.0167,일치율 = 100%,False
+gap,구멍 칸 합계,hard,60,2,60,58,0.0333,일치율 = 100%,False
+pit_width,구멍 너비,hard,50,12,50,38,0.24,일치율 = 100%,False
+platform_max,발판 최대 길이,hard,50,21,50,29,0.42,일치율 = 100%,False
+safe_start,시작 안전 구역,hard,60,35,60,25,0.5833,일치율 = 100%,False
+reachable,클리어 가능,hard,60,60,60,0,1.0,일치율 = 100%,True
+platform_min,발판 최소 길이,soft,30,0,388,315,0.8119,위반율 <= 5%,False
+platform_gap_min,발판 최소 간격,soft,40,13,213,59,0.277,위반율 <= 5%,False
+platform_gap_max,발판 최대 간격,soft,30,3,143,76,0.5315,위반율 <= 5%,False
