@@ -1,0 +1,27 @@
+{
+ "time": "2026-12-27 18:20:02",
+ "command": "check_maps.py maps/20261227-181738_세트1_난이도/L1 maps/20261227-181738_세트1_난이도/L2 maps/20261227-181738_세트1_난이도/L3 maps/20261227-181738_세트1_난이도/L4 maps/20261227-181738_세트1_난이도/L5 maps/20261227-181738_세트1_난이도/L6 --name 세트1_난이도_벽제한",
+ "maps_input": [
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261227-181738_세트1_난이도\\L1",
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261227-181738_세트1_난이도\\L2",
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261227-181738_세트1_난이도\\L3",
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261227-181738_세트1_난이도\\L4",
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261227-181738_세트1_난이도\\L5",
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261227-181738_세트1_난이도\\L6"
+ ],
+ "params": "맵마다 <이름>.params.json",
+ "unity": "",
+ "total": {
+  "maps": 60,
+  "hard_checks": 520,
+  "hard_passed": 520,
+  "hard_rate": 1.0,
+  "maps_all_hard_passed": 60,
+  "soft_items": 750,
+  "soft_violations": 0,
+  "soft_rate": 0.0,
+  "hard_met": true,
+  "soft_met": true
+ },
+ "notices": []
+}

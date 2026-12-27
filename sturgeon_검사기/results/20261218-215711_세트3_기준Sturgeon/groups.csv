@@ -1,0 +1,2 @@
+﻿group,maps,hard_checks,hard_passed,hard_rate,soft_items,soft_violations,soft_rate,mean_cols,mean_item,mean_enemy,mean_brick,mean_pipe,mean_block,mean_gap,mean_pits,mean_platforms,mean_platform_mean,mean_platform_gap_mean,mean_fall_zone_ratio,mean_path_moves
+기준 Sturgeon,60,120,120,1.0,0,0,,64.0,6.933,3.183,14.8,1.767,51.183,8.283,2.6,13.0,1.736,9.759,0.129,39.133

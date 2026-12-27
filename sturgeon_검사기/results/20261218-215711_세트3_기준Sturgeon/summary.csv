@@ -1,0 +1,3 @@
+﻿check,name,kind,maps,maps_passed,items,violations,rate,target,met
+width,맵 길이,hard,60,60,60,0,1.0,일치율 = 100%,True
+reachable,클리어 가능,hard,60,60,60,0,1.0,일치율 = 100%,True

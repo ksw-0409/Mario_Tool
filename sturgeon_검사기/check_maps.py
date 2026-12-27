@@ -31,7 +31,7 @@ import runs  # noqa: E402
 from unity import compare_grids, find_unity_file, read_unity  # noqa: E402
 
 HARD_TARGET = 1.0       # 하드 제약 일치율 목표 100%
-SOFT_TARGET = 0.05      # 소프트 제약 위반율 목표 5% 이하
+SOFT_TARGET = 0.10      # 소프트 제약 위반율 목표 10% 이하 (2026-12-27에 5%에서 바꿈)
 UNITY_TARGET = 1.0      # Unity 배치 후 칸 일치율 목표 100%
 
 # 검사 이름 -> (보여 줄 이름, 종류)

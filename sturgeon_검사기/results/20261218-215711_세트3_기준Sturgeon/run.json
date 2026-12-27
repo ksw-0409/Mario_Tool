@@ -1,0 +1,22 @@
+{
+ "time": "2026-12-18 21:57:11",
+ "command": "check_maps.py maps/20261218-215554_세트3_기준Sturgeon --name 세트3_기준Sturgeon",
+ "maps_input": [
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261218-215554_세트3_기준Sturgeon"
+ ],
+ "params": "맵마다 <이름>.params.json",
+ "unity": "",
+ "total": {
+  "maps": 60,
+  "hard_checks": 120,
+  "hard_passed": 120,
+  "hard_rate": 1.0,
+  "maps_all_hard_passed": 60,
+  "soft_items": 0,
+  "soft_violations": 0,
+  "soft_rate": "",
+  "hard_met": true,
+  "soft_met": ""
+ },
+ "notices": []
+}

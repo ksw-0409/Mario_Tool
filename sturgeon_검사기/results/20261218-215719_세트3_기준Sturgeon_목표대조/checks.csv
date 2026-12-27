@@ -1,0 +1,621 @@
+﻿map,group,check,name,kind,setting,measured,n,violations,passed,detail
+B-s01,기준 vs 1 아주 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s01,기준 vs 1 아주 쉬움,item,아이템 수,hard,16,7,1,1,False,차이 -9
+B-s01,기준 vs 1 아주 쉬움,enemy,적 수,hard,0,5,1,1,False,차이 +5
+B-s01,기준 vs 1 아주 쉬움,brick,벽돌 수,hard,32,15,1,1,False,차이 -17
+B-s01,기준 vs 1 아주 쉬움,gap,구멍 칸 합계,hard,0,6,1,1,False,차이 +6
+B-s01,기준 vs 1 아주 쉬움,safe_start,시작 안전 구역,hard,8,1,1,1,False,13행6열적
+B-s01,기준 vs 1 아주 쉬움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s01,기준 vs 1 아주 쉬움,platform_min,발판 최소 길이,soft,5,4 2 1 1 3 3 1 1 3 2 1,11,11,False,6행50열(4칸) 6행57열(2칸) 7행12열(1칸) 7행34열(1칸) 7행45열(3칸) 8행37열(3칸) 9행5열(1칸) 9행55열(1칸) 9행58열(3칸) 10행29열(2칸) 10행52열(1칸)
+B-s01,기준 vs 1 아주 쉬움,platform_gap_max,발판 최대 간격,soft,3,3 10 2 21,4,2,False,7행35열(10칸) 10행31열(21칸)
+B-s02,기준 vs 1 아주 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s02,기준 vs 1 아주 쉬움,item,아이템 수,hard,16,7,1,1,False,차이 -9
+B-s02,기준 vs 1 아주 쉬움,enemy,적 수,hard,0,2,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s02,기준 vs 1 아주 쉬움,brick,벽돌 수,hard,32,15,1,1,False,차이 -17
+B-s02,기준 vs 1 아주 쉬움,gap,구멍 칸 합계,hard,0,15,1,1,False,차이 +15
+B-s02,기준 vs 1 아주 쉬움,safe_start,시작 안전 구역,hard,8,2,1,1,False,14행10열구멍 14행11열구멍
+B-s02,기준 vs 1 아주 쉬움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s02,기준 vs 1 아주 쉬움,platform_min,발판 최소 길이,soft,5,1 1 3 1 4 1 3 1 1 2 4,11,11,False,3행62열(1칸) 4행32열(1칸) 4행36열(3칸) 5행41열(1칸) 6행59열(4칸) 7행46열(1칸) 7행53열(3칸) 8행7열(1칸) 10행4열(1칸) 10행27열(2칸) 10행55열(4칸)
+B-s02,기준 vs 1 아주 쉬움,platform_gap_max,발판 최대 간격,soft,3,3 6 22,3,2,False,7행47열(6칸) 10행5열(22칸)
+B-s03,기준 vs 1 아주 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s03,기준 vs 1 아주 쉬움,item,아이템 수,hard,16,7,1,1,False,차이 -9
+B-s03,기준 vs 1 아주 쉬움,enemy,적 수,hard,0,5,1,1,False,차이 +5
+B-s03,기준 vs 1 아주 쉬움,brick,벽돌 수,hard,32,15,1,1,False,차이 -17
+B-s03,기준 vs 1 아주 쉬움,gap,구멍 칸 합계,hard,0,7,1,1,False,차이 +7
+B-s03,기준 vs 1 아주 쉬움,safe_start,시작 안전 구역,hard,8,2,1,1,False,13행7열적 13행8열적
+B-s03,기준 vs 1 아주 쉬움,reachable,클리어 가능,hard,가능,41,1,0,True,
+B-s03,기준 vs 1 아주 쉬움,platform_min,발판 최소 길이,soft,5,3 2 1 1 1 1 1 1 3 1 4 3,12,12,False,3행3열(3칸) 3행13열(2칸) 4행59열(1칸) 5행20열(1칸) 6행8열(1칸) 6행11열(1칸) 6행36열(1칸) 7행5열(1칸) 9행14열(3칸) 9행39열(1칸) 9행57열(4칸) 10행7열(3칸)
+B-s03,기준 vs 1 아주 쉬움,platform_gap_max,발판 최대 간격,soft,3,7 2 24 22,4,3,False,3행6열(7칸) 6행12열(24칸) 9행17열(22칸)
+B-s04,기준 vs 1 아주 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s04,기준 vs 1 아주 쉬움,item,아이템 수,hard,16,7,1,1,False,차이 -9
+B-s04,기준 vs 1 아주 쉬움,enemy,적 수,hard,0,3,1,1,False,차이 +3
+B-s04,기준 vs 1 아주 쉬움,brick,벽돌 수,hard,32,15,1,1,False,차이 -17
+B-s04,기준 vs 1 아주 쉬움,gap,구멍 칸 합계,hard,0,4,1,1,False,차이 +4
+B-s04,기준 vs 1 아주 쉬움,safe_start,시작 안전 구역,hard,8,0,1,0,True,
+B-s04,기준 vs 1 아주 쉬움,reachable,클리어 가능,hard,가능,44,1,0,True,
+B-s04,기준 vs 1 아주 쉬움,platform_min,발판 최소 길이,soft,5,1 1 1 12 1 1 1 2 1 1,10,9,False,5행8열(1칸) 6행36열(1칸) 6행39열(1칸) 8행6열(1칸) 8행61열(1칸) 9행45열(1칸) 9행48열(2칸) 10행32열(1칸) 10행52열(1칸)
+B-s04,기준 vs 1 아주 쉬움,platform_gap_max,발판 최대 간격,soft,3,2 2 2,3,0,True,
+B-s05,기준 vs 1 아주 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s05,기준 vs 1 아주 쉬움,item,아이템 수,hard,16,7,1,1,False,차이 -9
+B-s05,기준 vs 1 아주 쉬움,enemy,적 수,hard,0,5,1,1,False,차이 +5
+B-s05,기준 vs 1 아주 쉬움,brick,벽돌 수,hard,32,15,1,1,False,차이 -17
+B-s05,기준 vs 1 아주 쉬움,gap,구멍 칸 합계,hard,0,2,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s05,기준 vs 1 아주 쉬움,safe_start,시작 안전 구역,hard,8,0,1,0,True,
+B-s05,기준 vs 1 아주 쉬움,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s05,기준 vs 1 아주 쉬움,platform_min,발판 최소 길이,soft,5,3 5 1 1 1 1 1 2 3 1 2 1,12,11,False,4행50열(3칸) 4행62열(1칸) 5행20열(1칸) 6행24열(1칸) 7행48열(1칸) 7행59열(1칸) 9행34열(2칸) 10행52열(3칸) 10행59열(1칸) 11행43열(2칸) 11행49열(1칸)
+B-s05,기준 vs 1 아주 쉬움,platform_gap_max,발판 최대 간격,soft,3,2 2 10 4 4,5,3,False,7행49열(10칸) 10행55열(4칸) 11행45열(4칸)
+B-s06,기준 vs 1 아주 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s06,기준 vs 1 아주 쉬움,item,아이템 수,hard,16,7,1,1,False,차이 -9
+B-s06,기준 vs 1 아주 쉬움,enemy,적 수,hard,0,2,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s06,기준 vs 1 아주 쉬움,brick,벽돌 수,hard,32,14,1,1,False,차이 -18
+B-s06,기준 vs 1 아주 쉬움,gap,구멍 칸 합계,hard,0,10,1,1,False,차이 +10
+B-s06,기준 vs 1 아주 쉬움,safe_start,시작 안전 구역,hard,8,0,1,0,True,
+B-s06,기준 vs 1 아주 쉬움,reachable,클리어 가능,hard,가능,41,1,0,True,
+B-s06,기준 vs 1 아주 쉬움,platform_min,발판 최소 길이,soft,5,1 4 1 4 3 1 1 1 1 1 1 2,12,12,False,4행25열(1칸) 4행28열(4칸) 6행20열(1칸) 6행36열(4칸) 6행51열(3칸) 7행11열(1칸) 7행25열(1칸) 7행33열(1칸) 8행48열(1칸) 10행4열(1칸) 10행25열(1칸) 10행56열(2칸)
+B-s06,기준 vs 1 아주 쉬움,platform_gap_max,발판 최대 간격,soft,3,2 15 11 7,4,3,False,6행21열(15칸) 6행40열(11칸) 7행26열(7칸)
+B-s07,기준 vs 1 아주 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s07,기준 vs 1 아주 쉬움,item,아이템 수,hard,16,7,1,1,False,차이 -9
+B-s07,기준 vs 1 아주 쉬움,enemy,적 수,hard,0,3,1,1,False,차이 +3
+B-s07,기준 vs 1 아주 쉬움,brick,벽돌 수,hard,32,15,1,1,False,차이 -17
+B-s07,기준 vs 1 아주 쉬움,gap,구멍 칸 합계,hard,0,4,1,1,False,차이 +4
+B-s07,기준 vs 1 아주 쉬움,safe_start,시작 안전 구역,hard,8,2,1,1,False,14행10열구멍 14행11열구멍
+B-s07,기준 vs 1 아주 쉬움,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s07,기준 vs 1 아주 쉬움,platform_min,발판 최소 길이,soft,5,1 1 1 1 1 3 2 1 1 2 1 1 5 1,14,13,False,3행47열(1칸) 4행25열(1칸) 4행52열(1칸) 5행35열(1칸) 6행42열(1칸) 6행45열(3칸) 7행38열(2칸) 7행56열(1칸) 8행52열(1칸) 9행12열(2칸) 9행49열(1칸) 10행27열(1칸) 11행32열(1칸)
+B-s07,기준 vs 1 아주 쉬움,platform_gap_max,발판 최대 간격,soft,3,26 2 16 7,4,3,False,4행26열(26칸) 7행40열(16칸) 10행28열(7칸)
+B-s08,기준 vs 1 아주 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s08,기준 vs 1 아주 쉬움,item,아이템 수,hard,16,6,1,1,False,차이 -10
+B-s08,기준 vs 1 아주 쉬움,enemy,적 수,hard,0,5,1,1,False,차이 +5
+B-s08,기준 vs 1 아주 쉬움,brick,벽돌 수,hard,32,15,1,1,False,차이 -17
+B-s08,기준 vs 1 아주 쉬움,gap,구멍 칸 합계,hard,0,7,1,1,False,차이 +7
+B-s08,기준 vs 1 아주 쉬움,safe_start,시작 안전 구역,hard,8,5,1,1,False,14행7열구멍 14행8열구멍 14행9열구멍 14행10열구멍 14행11열구멍
+B-s08,기준 vs 1 아주 쉬움,reachable,클리어 가능,hard,가능,37,1,0,True,
+B-s08,기준 vs 1 아주 쉬움,platform_min,발판 최소 길이,soft,5,1 1 1 1 1 1 1 1 1 1 3 1 2 1 3 1,16,16,False,3행60열(1칸) 4행47열(1칸) 4행52열(1칸) 6행44열(1칸) 6행61열(1칸) 7행27열(1칸) 7행30열(1칸) 7행51열(1칸) 8행18열(1칸) 8행21열(1칸) 8행56열(3칸) 9행12열(1칸) 9행46열(2칸) 10행4열(1칸) 10행51열(3칸) 11행56열(1칸)
+B-s08,기준 vs 1 아주 쉬움,platform_gap_max,발판 최대 간격,soft,3,4 16 2 2,4,2,False,4행48열(4칸) 6행45열(16칸)
+B-s09,기준 vs 1 아주 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s09,기준 vs 1 아주 쉬움,item,아이템 수,hard,16,7,1,1,False,차이 -9
+B-s09,기준 vs 1 아주 쉬움,enemy,적 수,hard,0,3,1,1,False,차이 +3
+B-s09,기준 vs 1 아주 쉬움,brick,벽돌 수,hard,32,15,1,1,False,차이 -17
+B-s09,기준 vs 1 아주 쉬움,gap,구멍 칸 합계,hard,0,5,1,1,False,차이 +5
+B-s09,기준 vs 1 아주 쉬움,safe_start,시작 안전 구역,hard,8,0,1,0,True,
+B-s09,기준 vs 1 아주 쉬움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s09,기준 vs 1 아주 쉬움,platform_min,발판 최소 길이,soft,5,1 1 1 3 1 1 5 1 3 2 3,11,10,False,4행48열(1칸) 4행62열(1칸) 5행20열(1칸) 5행57열(3칸) 6행5열(1칸) 7행41열(1칸) 8행24열(1칸) 8행27열(3칸) 8행61열(2칸) 10행55열(3칸)
+B-s09,기준 vs 1 아주 쉬움,platform_gap_max,발판 최대 간격,soft,3,13 36 6 2,4,3,False,4행49열(13칸) 5행21열(36칸) 7행42열(6칸)
+B-s10,기준 vs 1 아주 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s10,기준 vs 1 아주 쉬움,item,아이템 수,hard,16,7,1,1,False,차이 -9
+B-s10,기준 vs 1 아주 쉬움,enemy,적 수,hard,0,7,1,1,False,차이 +7
+B-s10,기준 vs 1 아주 쉬움,brick,벽돌 수,hard,32,15,1,1,False,차이 -17
+B-s10,기준 vs 1 아주 쉬움,gap,구멍 칸 합계,hard,0,5,1,1,False,차이 +5
+B-s10,기준 vs 1 아주 쉬움,safe_start,시작 안전 구역,hard,8,0,1,0,True,
+B-s10,기준 vs 1 아주 쉬움,reachable,클리어 가능,hard,가능,43,1,0,True,
+B-s10,기준 vs 1 아주 쉬움,platform_min,발판 최소 길이,soft,5,1 1 1 1 1 1 1 3 1 3 1 2 1 2 2,15,15,False,3행59열(1칸) 4행44열(1칸) 5행28열(1칸) 5행50열(1칸) 5행62열(1칸) 6행25열(1칸) 6행47열(1칸) 6행55열(3칸) 7행38열(1칸) 7행42열(3칸) 8행8열(1칸) 10행37열(2칸) 10행50열(1칸) 10행53열(2칸) 11행30열(2칸)
+B-s10,기준 vs 1 아주 쉬움,platform_gap_max,발판 최대 간격,soft,3,21 11 21 7 3 11 2,7,5,False,5행29열(21칸) 5행51열(11칸) 6행26열(21칸) 6행48열(7칸) 10행39열(11칸)
+B-s11,기준 vs 2 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s11,기준 vs 2 쉬움,item,아이템 수,hard,12,7,1,1,False,차이 -5
+B-s11,기준 vs 2 쉬움,enemy,적 수,hard,4,4,1,0,True,
+B-s11,기준 vs 2 쉬움,brick,벽돌 수,hard,28,15,1,1,False,차이 -13
+B-s11,기준 vs 2 쉬움,gap,구멍 칸 합계,hard,8,5,1,1,False,차이 -3
+B-s11,기준 vs 2 쉬움,pit_width,구멍 너비,hard,2~4,2 3,2,0,True,
+B-s11,기준 vs 2 쉬움,platform_max,발판 최대 길이,hard,6,4,13,0,True,
+B-s11,기준 vs 2 쉬움,safe_start,시작 안전 구역,hard,6,0,1,0,True,
+B-s11,기준 vs 2 쉬움,reachable,클리어 가능,hard,가능,41,1,0,True,
+B-s11,기준 vs 2 쉬움,platform_min,발판 최소 길이,soft,3,1 3 4 1 1 3 1 1 1 1 3 1 1,13,9,False,5행33열(1칸) 6행23열(1칸) 6행27열(1칸) 7행47열(1칸) 8행50열(1칸) 8행55열(1칸) 9행36열(1칸) 11행45열(1칸) 11행49열(1칸)
+B-s11,기준 vs 2 쉬움,platform_gap_max,발판 최대 간격,soft,4,22 6 3 5 4 3,6,3,False,5행34열(22칸) 6행17열(6칸) 7행42열(5칸)
+B-s12,기준 vs 2 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s12,기준 vs 2 쉬움,item,아이템 수,hard,12,7,1,1,False,차이 -5
+B-s12,기준 vs 2 쉬움,enemy,적 수,hard,4,2,1,1,False,차이 -2
+B-s12,기준 vs 2 쉬움,brick,벽돌 수,hard,28,15,1,1,False,차이 -13
+B-s12,기준 vs 2 쉬움,gap,구멍 칸 합계,hard,8,8,1,0,True,
+B-s12,기준 vs 2 쉬움,pit_width,구멍 너비,hard,2~4,2 2 2 2,4,0,True,
+B-s12,기준 vs 2 쉬움,platform_max,발판 최대 길이,hard,6,6,10,0,True,
+B-s12,기준 vs 2 쉬움,safe_start,시작 안전 구역,hard,6,1,1,1,False,6행6열적
+B-s12,기준 vs 2 쉬움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s12,기준 vs 2 쉬움,platform_min,발판 최소 길이,soft,3,1 1 2 1 1 1 1 3 5 6,10,7,False,3행24열(1칸) 3행27열(1칸) 3행30열(2칸) 5행34열(1칸) 5행37열(1칸) 5행40열(1칸) 7행50열(1칸)
+B-s12,기준 vs 2 쉬움,platform_gap_max,발판 최대 간격,soft,4,2 2 2 2,4,0,True,
+B-s13,기준 vs 2 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s13,기준 vs 2 쉬움,item,아이템 수,hard,12,7,1,1,False,차이 -5
+B-s13,기준 vs 2 쉬움,enemy,적 수,hard,4,3,1,1,False,차이 -1
+B-s13,기준 vs 2 쉬움,brick,벽돌 수,hard,28,15,1,1,False,차이 -13
+B-s13,기준 vs 2 쉬움,gap,구멍 칸 합계,hard,8,0,1,1,False,차이 -8
+B-s13,기준 vs 2 쉬움,pit_width,구멍 너비,hard,2~4,-,0,0,True,
+B-s13,기준 vs 2 쉬움,platform_max,발판 최대 길이,hard,6,3,12,0,True,
+B-s13,기준 vs 2 쉬움,safe_start,시작 안전 구역,hard,6,1,1,1,False,13행10열적
+B-s13,기준 vs 2 쉬움,reachable,클리어 가능,hard,가능,37,1,0,True,
+B-s13,기준 vs 2 쉬움,platform_min,발판 최소 길이,soft,3,1 3 2 1 2 1 2 3 1 2 3 1,12,9,False,3행54열(1칸) 4행46열(2칸) 4행51열(1칸) 4행57열(2칸) 7행54열(1칸) 8행49열(2칸) 10행56열(1칸) 11행21열(2칸) 11행53열(1칸)
+B-s13,기준 vs 2 쉬움,platform_gap_max,발판 최대 간격,soft,4,2 3 5 2,4,1,False,4행52열(5칸)
+B-s14,기준 vs 2 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s14,기준 vs 2 쉬움,item,아이템 수,hard,12,7,1,1,False,차이 -5
+B-s14,기준 vs 2 쉬움,enemy,적 수,hard,4,4,1,0,True,
+B-s14,기준 vs 2 쉬움,brick,벽돌 수,hard,28,15,1,1,False,차이 -13
+B-s14,기준 vs 2 쉬움,gap,구멍 칸 합계,hard,8,5,1,1,False,차이 -3
+B-s14,기준 vs 2 쉬움,pit_width,구멍 너비,hard,2~4,5,1,1,False,범위 밖: 5
+B-s14,기준 vs 2 쉬움,platform_max,발판 최대 길이,hard,6,6,12,0,True,
+B-s14,기준 vs 2 쉬움,safe_start,시작 안전 구역,hard,6,3,1,1,False,9행6열적 13행9열적 13행10열적
+B-s14,기준 vs 2 쉬움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s14,기준 vs 2 쉬움,platform_min,발판 최소 길이,soft,3,2 1 2 1 2 2 1 1 2 6 1 1,12,11,False,5행13열(2칸) 6행40열(1칸) 6행51열(2칸) 6행56열(1칸) 8행13열(2칸) 8행30열(2칸) 9행18열(1칸) 9행41열(1칸) 9행59열(2칸) 10행21열(1칸) 12행51열(1칸)
+B-s14,기준 vs 2 쉬움,platform_gap_max,발판 최대 간격,soft,4,10 3 15 11,4,3,False,6행41열(10칸) 8행15열(15칸) 10행10열(11칸)
+B-s15,기준 vs 2 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s15,기준 vs 2 쉬움,item,아이템 수,hard,12,7,1,1,False,차이 -5
+B-s15,기준 vs 2 쉬움,enemy,적 수,hard,4,2,1,1,False,차이 -2
+B-s15,기준 vs 2 쉬움,brick,벽돌 수,hard,28,15,1,1,False,차이 -13
+B-s15,기준 vs 2 쉬움,gap,구멍 칸 합계,hard,8,8,1,0,True,
+B-s15,기준 vs 2 쉬움,pit_width,구멍 너비,hard,2~4,8,1,1,False,범위 밖: 8
+B-s15,기준 vs 2 쉬움,platform_max,발판 최대 길이,hard,6,2,18,0,True,
+B-s15,기준 vs 2 쉬움,safe_start,시작 안전 구역,hard,6,2,1,1,False,13행6열적 14행9열구멍
+B-s15,기준 vs 2 쉬움,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s15,기준 vs 2 쉬움,platform_min,발판 최소 길이,soft,3,1 1 2 2 1 1 1 1 1 1 1 2 1 1 2 1 1 1,18,18,False,3행32열(1칸) 5행20열(1칸) 5행36열(2칸) 5행47열(2칸) 5행51열(1칸) 6행23열(1칸) 6행42열(1칸) 6행54열(1칸) 7행32열(1칸) 8행17열(1칸) 8행20열(1칸) 8행46열(2칸) 8행61열(1칸) 9행43열(1칸) 10행3열(2칸) 10행7열(1칸) 10행13열(1칸) 11행48열(1칸)
+B-s15,기준 vs 2 쉬움,platform_gap_max,발판 최대 간격,soft,4,15 9 2 18 11 2 13 2 5,9,6,False,5행21열(15칸) 5행38열(9칸) 6행24열(18칸) 6행43열(11칸) 8행48열(13칸) 10행8열(5칸)
+B-s16,기준 vs 2 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s16,기준 vs 2 쉬움,item,아이템 수,hard,12,7,1,1,False,차이 -5
+B-s16,기준 vs 2 쉬움,enemy,적 수,hard,4,2,1,1,False,차이 -2
+B-s16,기준 vs 2 쉬움,brick,벽돌 수,hard,28,15,1,1,False,차이 -13
+B-s16,기준 vs 2 쉬움,gap,구멍 칸 합계,hard,8,9,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s16,기준 vs 2 쉬움,pit_width,구멍 너비,hard,2~4,2 2 3 2,4,0,True,
+B-s16,기준 vs 2 쉬움,platform_max,발판 최대 길이,hard,6,8,13,1,False,7행30열(8칸)
+B-s16,기준 vs 2 쉬움,safe_start,시작 안전 구역,hard,6,2,1,1,False,14행6열구멍 14행7열구멍
+B-s16,기준 vs 2 쉬움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s16,기준 vs 2 쉬움,platform_min,발판 최소 길이,soft,3,3 1 1 1 8 1 1 1 1 1 1 1 1,13,11,False,5행43열(1칸) 6행48열(1칸) 7행17열(1칸) 7행53열(1칸) 8행60열(1칸) 9행43열(1칸) 9행46열(1칸) 11행7열(1칸) 11행49열(1칸) 11행53열(1칸) 11행57열(1칸)
+B-s16,기준 vs 2 쉬움,platform_gap_max,발판 최대 간격,soft,4,15 2 3 3,4,1,False,7행38열(15칸)
+B-s17,기준 vs 2 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s17,기준 vs 2 쉬움,item,아이템 수,hard,12,6,1,1,False,차이 -6
+B-s17,기준 vs 2 쉬움,enemy,적 수,hard,4,3,1,1,False,차이 -1
+B-s17,기준 vs 2 쉬움,brick,벽돌 수,hard,28,14,1,1,False,차이 -14
+B-s17,기준 vs 2 쉬움,gap,구멍 칸 합계,hard,8,4,1,1,False,차이 -4
+B-s17,기준 vs 2 쉬움,pit_width,구멍 너비,hard,2~4,2 2,2,0,True,
+B-s17,기준 vs 2 쉬움,platform_max,발판 최대 길이,hard,6,3,15,0,True,
+B-s17,기준 vs 2 쉬움,safe_start,시작 안전 구역,hard,6,1,1,1,False,13행7열적
+B-s17,기준 vs 2 쉬움,reachable,클리어 가능,hard,가능,37,1,0,True,
+B-s17,기준 vs 2 쉬움,platform_min,발판 최소 길이,soft,3,1 1 2 1 1 1 1 3 2 1 1 1 1 1 2,15,14,False,3행55열(1칸) 4행33열(1칸) 4행58열(2칸) 5행8열(1칸) 5행51열(1칸) 6행14열(1칸) 6행17열(1칸) 6행39열(2칸) 7행5열(1칸) 7행45열(1칸) 8행35열(1칸) 8행48열(1칸) 8행53열(1칸) 9행58열(2칸)
+B-s17,기준 vs 2 쉬움,platform_gap_max,발판 최대 간격,soft,4,24 42 2 9 9 12 4,7,5,False,4행34열(24칸) 5행9열(42칸) 6행18열(9칸) 6행30열(9칸) 8행36열(12칸)
+B-s18,기준 vs 2 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s18,기준 vs 2 쉬움,item,아이템 수,hard,12,7,1,1,False,차이 -5
+B-s18,기준 vs 2 쉬움,enemy,적 수,hard,4,2,1,1,False,차이 -2
+B-s18,기준 vs 2 쉬움,brick,벽돌 수,hard,28,15,1,1,False,차이 -13
+B-s18,기준 vs 2 쉬움,gap,구멍 칸 합계,hard,8,5,1,1,False,차이 -3
+B-s18,기준 vs 2 쉬움,pit_width,구멍 너비,hard,2~4,3 2,2,0,True,
+B-s18,기준 vs 2 쉬움,platform_max,발판 최대 길이,hard,6,6,12,0,True,
+B-s18,기준 vs 2 쉬움,safe_start,시작 안전 구역,hard,6,0,1,0,True,
+B-s18,기준 vs 2 쉬움,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s18,기준 vs 2 쉬움,platform_min,발판 최소 길이,soft,3,2 1 3 1 1 1 1 6 1 1 1 3,12,9,False,3행44열(2칸) 3행57열(1칸) 5행31열(1칸) 5행49열(1칸) 5행60열(1칸) 6행46열(1칸) 7행43열(1칸) 8행38열(1칸) 8행60열(1칸)
+B-s18,기준 vs 2 쉬움,platform_gap_max,발판 최대 간격,soft,4,11 17 10 5 21,5,5,False,3행46열(11칸) 5행32열(17칸) 5행50열(10칸) 6행47열(5칸) 8행39열(21칸)
+B-s19,기준 vs 2 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s19,기준 vs 2 쉬움,item,아이템 수,hard,12,7,1,1,False,차이 -5
+B-s19,기준 vs 2 쉬움,enemy,적 수,hard,4,2,1,1,False,차이 -2
+B-s19,기준 vs 2 쉬움,brick,벽돌 수,hard,28,15,1,1,False,차이 -13
+B-s19,기준 vs 2 쉬움,gap,구멍 칸 합계,hard,8,7,1,1,False,차이 -1
+B-s19,기준 vs 2 쉬움,pit_width,구멍 너비,hard,2~4,2 2 3,3,0,True,
+B-s19,기준 vs 2 쉬움,platform_max,발판 최대 길이,hard,6,4,13,0,True,
+B-s19,기준 vs 2 쉬움,safe_start,시작 안전 구역,hard,6,1,1,1,False,13행6열적
+B-s19,기준 vs 2 쉬움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s19,기준 vs 2 쉬움,platform_min,발판 최소 길이,soft,3,1 1 1 3 1 2 2 2 1 1 2 4 1,13,11,False,5행8열(1칸) 6행11열(1칸) 6행31열(1칸) 7행27열(1칸) 8행3열(2칸) 8행52열(2칸) 9행21열(2칸) 9행34열(1칸) 9행44열(1칸) 9행48열(2칸) 11행52열(1칸)
+B-s19,기준 vs 2 쉬움,platform_gap_max,발판 최대 간격,soft,4,28 9 3,3,2,False,6행32열(28칸) 9행35열(9칸)
+B-s20,기준 vs 2 쉬움,width,맵 길이,hard,64,64,1,0,True,
+B-s20,기준 vs 2 쉬움,item,아이템 수,hard,12,7,1,1,False,차이 -5
+B-s20,기준 vs 2 쉬움,enemy,적 수,hard,4,6,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s20,기준 vs 2 쉬움,brick,벽돌 수,hard,28,15,1,1,False,차이 -13
+B-s20,기준 vs 2 쉬움,gap,구멍 칸 합계,hard,8,4,1,1,False,차이 -4
+B-s20,기준 vs 2 쉬움,pit_width,구멍 너비,hard,2~4,2 2,2,0,True,
+B-s20,기준 vs 2 쉬움,platform_max,발판 최대 길이,hard,6,4,13,0,True,
+B-s20,기준 vs 2 쉬움,safe_start,시작 안전 구역,hard,6,2,1,1,False,13행7열적 14행10열구멍
+B-s20,기준 vs 2 쉬움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s20,기준 vs 2 쉬움,platform_min,발판 최소 길이,soft,3,1 1 1 1 1 1 2 3 1 4 4 1 1,13,10,False,3행42열(1칸) 3행54열(1칸) 5행45열(1칸) 5행58열(1칸) 5행61열(1칸) 6행35열(1칸) 6행41열(2칸) 7행55열(1칸) 10행6열(1칸) 10행46열(1칸)
+B-s20,기준 vs 2 쉬움,platform_gap_max,발판 최대 간격,soft,4,11 12 2 5 2 39,6,4,False,3행43열(11칸) 5행46열(12칸) 6행36열(5칸) 8행20열(39칸)
+B-s21,기준 vs 3 보통,width,맵 길이,hard,64,64,1,0,True,
+B-s21,기준 vs 3 보통,item,아이템 수,hard,8,7,1,1,False,차이 -1
+B-s21,기준 vs 3 보통,enemy,적 수,hard,8,2,1,1,False,차이 -6
+B-s21,기준 vs 3 보통,brick,벽돌 수,hard,22,15,1,1,False,차이 -7
+B-s21,기준 vs 3 보통,gap,구멍 칸 합계,hard,18,8,1,1,False,차이 -10
+B-s21,기준 vs 3 보통,pit_width,구멍 너비,hard,4~6,3 2 3,3,3,False,범위 밖: 3 2 3
+B-s21,기준 vs 3 보통,platform_max,발판 최대 길이,hard,4,4,15,0,True,
+B-s21,기준 vs 3 보통,safe_start,시작 안전 구역,hard,5,0,1,0,True,
+B-s21,기준 vs 3 보통,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s21,기준 vs 3 보통,platform_min,발판 최소 길이,soft,2,2 1 1 2 1 1 4 1 2 1 1 1 1 1 2,15,10,False,4행61열(1칸) 5행9열(1칸) 5행54열(1칸) 5행57열(1칸) 7행4열(1칸) 8행12열(1칸) 8행50열(1칸) 8행57열(1칸) 9행54열(1칸) 11행14열(1칸)
+B-s21,기준 vs 3 보통,platform_gap_min,발판 최소 간격,soft,2,44 39 3 2 56 37 6,7,0,True,
+B-s21,기준 vs 3 보통,platform_gap_max,발판 최대 간격,soft,6,44 39 3 2 56 37 6,7,4,False,4행17열(44칸) 5행10열(39칸) 7행5열(56칸) 8행13열(37칸)
+B-s22,기준 vs 3 보통,width,맵 길이,hard,64,64,1,0,True,
+B-s22,기준 vs 3 보통,item,아이템 수,hard,8,7,1,1,False,차이 -1
+B-s22,기준 vs 3 보통,enemy,적 수,hard,8,2,1,1,False,차이 -6
+B-s22,기준 vs 3 보통,brick,벽돌 수,hard,22,14,1,1,False,차이 -8
+B-s22,기준 vs 3 보통,gap,구멍 칸 합계,hard,18,10,1,1,False,차이 -8
+B-s22,기준 vs 3 보통,pit_width,구멍 너비,hard,4~6,2 2 2 2 2,5,5,False,범위 밖: 2 2 2 2 2
+B-s22,기준 vs 3 보통,platform_max,발판 최대 길이,hard,4,4,15,0,True,
+B-s22,기준 vs 3 보통,safe_start,시작 안전 구역,hard,5,1,1,1,False,13행6열적
+B-s22,기준 vs 3 보통,reachable,클리어 가능,hard,가능,42,1,0,True,
+B-s22,기준 vs 3 보통,platform_min,발판 최소 길이,soft,2,1 1 1 4 1 1 2 1 1 1 3 1 1 1 1,15,12,False,3행54열(1칸) 5행40열(1칸) 5행43열(1칸) 6행59열(1칸) 7행50열(1칸) 8행44열(1칸) 9행26열(1칸) 9행30열(1칸) 10행7열(1칸) 10행47열(1칸) 10행50열(1칸) 11행18열(1칸)
+B-s22,기준 vs 3 보통,platform_gap_min,발판 최소 간격,soft,2,2 24 2 3 2,5,0,True,
+B-s22,기준 vs 3 보통,platform_gap_max,발판 최대 간격,soft,6,2 24 2 3 2,5,1,False,6행35열(24칸)
+B-s23,기준 vs 3 보통,width,맵 길이,hard,64,64,1,0,True,
+B-s23,기준 vs 3 보통,item,아이템 수,hard,8,6,1,1,False,차이 -2
+B-s23,기준 vs 3 보통,enemy,적 수,hard,8,2,1,1,False,차이 -6
+B-s23,기준 vs 3 보통,brick,벽돌 수,hard,22,13,1,1,False,차이 -9
+B-s23,기준 vs 3 보통,gap,구멍 칸 합계,hard,18,14,1,1,False,차이 -4
+B-s23,기준 vs 3 보통,pit_width,구멍 너비,hard,4~6,6 3 2 3,4,3,False,범위 밖: 3 2 3
+B-s23,기준 vs 3 보통,platform_max,발판 최대 길이,hard,4,3,14,0,True,
+B-s23,기준 vs 3 보통,safe_start,시작 안전 구역,hard,5,0,1,0,True,
+B-s23,기준 vs 3 보통,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s23,기준 vs 3 보통,platform_min,발판 최소 길이,soft,2,1 1 2 1 1 1 1 3 1 1 1 1 2 2,14,10,False,3행49열(1칸) 3행54열(1칸) 5행57열(1칸) 5행61열(1칸) 6행51열(1칸) 7행18열(1칸) 8행60열(1칸) 9행21열(1칸) 9행48열(1칸) 9행51열(1칸)
+B-s23,기준 vs 3 보통,platform_gap_min,발판 최소 간격,soft,2,4 3 19 26 2,5,0,True,
+B-s23,기준 vs 3 보통,platform_gap_max,발판 최대 간격,soft,6,4 3 19 26 2,5,2,False,7행19열(19칸) 9행22열(26칸)
+B-s24,기준 vs 3 보통,width,맵 길이,hard,64,64,1,0,True,
+B-s24,기준 vs 3 보통,item,아이템 수,hard,8,7,1,1,False,차이 -1
+B-s24,기준 vs 3 보통,enemy,적 수,hard,8,3,1,1,False,차이 -5
+B-s24,기준 vs 3 보통,brick,벽돌 수,hard,22,14,1,1,False,차이 -8
+B-s24,기준 vs 3 보통,gap,구멍 칸 합계,hard,18,4,1,1,False,차이 -14
+B-s24,기준 vs 3 보통,pit_width,구멍 너비,hard,4~6,2 2,2,2,False,범위 밖: 2 2
+B-s24,기준 vs 3 보통,platform_max,발판 최대 길이,hard,4,4,15,0,True,
+B-s24,기준 vs 3 보통,safe_start,시작 안전 구역,hard,5,0,1,0,True,
+B-s24,기준 vs 3 보통,reachable,클리어 가능,hard,가능,40,1,0,True,
+B-s24,기준 vs 3 보통,platform_min,발판 최소 길이,soft,2,1 2 1 2 4 1 1 1 1 2 1 1 1 1 1,15,11,False,4행49열(1칸) 5행17열(1칸) 7행58열(1칸) 8행12열(1칸) 8행15열(1칸) 8행33열(1칸) 10행5열(1칸) 10행55열(1칸) 11행15열(1칸) 11행51열(1칸) 11행58열(1칸)
+B-s24,기준 vs 3 보통,platform_gap_min,발판 최소 간격,soft,2,6 13 2 17 11 6,6,0,True,
+B-s24,기준 vs 3 보통,platform_gap_max,발판 최대 간격,soft,6,6 13 2 17 11 6,6,3,False,6행39열(13칸) 8행16열(17칸) 8행34열(11칸)
+B-s25,기준 vs 3 보통,width,맵 길이,hard,64,64,1,0,True,
+B-s25,기준 vs 3 보통,item,아이템 수,hard,8,7,1,1,False,차이 -1
+B-s25,기준 vs 3 보통,enemy,적 수,hard,8,2,1,1,False,차이 -6
+B-s25,기준 vs 3 보통,brick,벽돌 수,hard,22,14,1,1,False,차이 -8
+B-s25,기준 vs 3 보통,gap,구멍 칸 합계,hard,18,11,1,1,False,차이 -7
+B-s25,기준 vs 3 보통,pit_width,구멍 너비,hard,4~6,2 2 2 5,4,3,False,범위 밖: 2 2 2
+B-s25,기준 vs 3 보통,platform_max,발판 최대 길이,hard,4,6,9,1,False,6행52열(6칸)
+B-s25,기준 vs 3 보통,safe_start,시작 안전 구역,hard,5,2,1,1,False,14행6열구멍 14행7열구멍
+B-s25,기준 vs 3 보통,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s25,기준 vs 3 보통,platform_min,발판 최소 길이,soft,2,1 1 1 3 1 6 3 2 3,9,4,False,3행52열(1칸) 3행56열(1칸) 4행60열(1칸) 6행49열(1칸)
+B-s25,기준 vs 3 보통,platform_gap_min,발판 최소 간격,soft,2,3 2 15,3,0,True,
+B-s25,기준 vs 3 보통,platform_gap_max,발판 최대 간격,soft,6,3 2 15,3,1,False,8행45열(15칸)
+B-s26,기준 vs 3 보통,width,맵 길이,hard,64,64,1,0,True,
+B-s26,기준 vs 3 보통,item,아이템 수,hard,8,7,1,1,False,차이 -1
+B-s26,기준 vs 3 보통,enemy,적 수,hard,8,6,1,1,False,차이 -2
+B-s26,기준 vs 3 보통,brick,벽돌 수,hard,22,15,1,1,False,차이 -7
+B-s26,기준 vs 3 보통,gap,구멍 칸 합계,hard,18,5,1,1,False,차이 -13
+B-s26,기준 vs 3 보통,pit_width,구멍 너비,hard,4~6,5,1,0,True,
+B-s26,기준 vs 3 보통,platform_max,발판 최대 길이,hard,4,2,17,0,True,
+B-s26,기준 vs 3 보통,safe_start,시작 안전 구역,hard,5,1,1,1,False,13행7열적
+B-s26,기준 vs 3 보통,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s26,기준 vs 3 보통,platform_min,발판 최소 길이,soft,2,2 1 2 1 2 1 1 1 1 1 1 1 1 2 2 1 1,17,12,False,4행53열(1칸) 5행50열(1칸) 6행18열(1칸) 6행36열(1칸) 6행43열(1칸) 7행53열(1칸) 7행57열(1칸) 8행40열(1칸) 8행46열(1칸) 8행49열(1칸) 9행32열(1칸) 10행43열(1칸)
+B-s26,기준 vs 3 보통,platform_gap_min,발판 최소 간격,soft,2,5 2 10 17 6 3 5 2 10,9,0,True,
+B-s26,기준 vs 3 보통,platform_gap_max,발판 최대 간격,soft,6,5 2 10 17 6 3 5 2 10,9,3,False,5행51열(10칸) 6행19열(17칸) 8행50열(10칸)
+B-s27,기준 vs 3 보통,width,맵 길이,hard,64,64,1,0,True,
+B-s27,기준 vs 3 보통,item,아이템 수,hard,8,7,1,1,False,차이 -1
+B-s27,기준 vs 3 보통,enemy,적 수,hard,8,2,1,1,False,차이 -6
+B-s27,기준 vs 3 보통,brick,벽돌 수,hard,22,15,1,1,False,차이 -7
+B-s27,기준 vs 3 보통,gap,구멍 칸 합계,hard,18,11,1,1,False,차이 -7
+B-s27,기준 vs 3 보통,pit_width,구멍 너비,hard,4~6,9 2,2,2,False,범위 밖: 9 2
+B-s27,기준 vs 3 보통,platform_max,발판 최대 길이,hard,4,5,11,1,False,9행10열(5칸)
+B-s27,기준 vs 3 보통,safe_start,시작 안전 구역,hard,5,1,1,1,False,14행8열구멍
+B-s27,기준 vs 3 보통,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s27,기준 vs 3 보통,platform_min,발판 최소 길이,soft,2,2 1 2 1 1 2 5 2 1 1 4,11,5,False,6행30열(1칸) 6행61열(1칸) 8행57열(1칸) 9행60열(1칸) 10행52열(1칸)
+B-s27,기준 vs 3 보통,platform_gap_min,발판 최소 간격,soft,2,11 4 24,3,0,True,
+B-s27,기준 vs 3 보통,platform_gap_max,발판 최대 간격,soft,6,11 4 24,3,2,False,6행50열(11칸) 9행15열(24칸)
+B-s28,기준 vs 3 보통,width,맵 길이,hard,64,64,1,0,True,
+B-s28,기준 vs 3 보통,item,아이템 수,hard,8,7,1,1,False,차이 -1
+B-s28,기준 vs 3 보통,enemy,적 수,hard,8,3,1,1,False,차이 -5
+B-s28,기준 vs 3 보통,brick,벽돌 수,hard,22,15,1,1,False,차이 -7
+B-s28,기준 vs 3 보통,gap,구멍 칸 합계,hard,18,16,1,1,False,차이 -2
+B-s28,기준 vs 3 보통,pit_width,구멍 너비,hard,4~6,2 3 11,3,3,False,범위 밖: 2 3 11
+B-s28,기준 vs 3 보통,platform_max,발판 최대 길이,hard,4,3,13,0,True,
+B-s28,기준 vs 3 보통,safe_start,시작 안전 구역,hard,5,2,1,1,False,14행6열구멍 14행7열구멍
+B-s28,기준 vs 3 보통,reachable,클리어 가능,hard,가능,41,1,0,True,
+B-s28,기준 vs 3 보통,platform_min,발판 최소 길이,soft,2,2 1 2 3 2 1 1 1 3 1 1 1 3,13,7,False,5행38열(1칸) 8행34열(1칸) 8행38열(1칸) 9행9열(1칸) 9행62열(1칸) 10행50열(1칸) 12행33열(1칸)
+B-s28,기준 vs 3 보통,platform_gap_min,발판 최소 간격,soft,2,17 3 6 2,4,0,True,
+B-s28,기준 vs 3 보통,platform_gap_max,발판 최대 간격,soft,6,17 3 6 2,4,1,False,5행39열(17칸)
+B-s29,기준 vs 3 보통,width,맵 길이,hard,64,64,1,0,True,
+B-s29,기준 vs 3 보통,item,아이템 수,hard,8,7,1,1,False,차이 -1
+B-s29,기준 vs 3 보통,enemy,적 수,hard,8,4,1,1,False,차이 -4
+B-s29,기준 vs 3 보통,brick,벽돌 수,hard,22,15,1,1,False,차이 -7
+B-s29,기준 vs 3 보통,gap,구멍 칸 합계,hard,18,9,1,1,False,차이 -9
+B-s29,기준 vs 3 보통,pit_width,구멍 너비,hard,4~6,3 2 2 2,4,4,False,범위 밖: 3 2 2 2
+B-s29,기준 vs 3 보통,platform_max,발판 최대 길이,hard,4,4,11,0,True,
+B-s29,기준 vs 3 보통,safe_start,시작 안전 구역,hard,5,2,1,1,False,14행7열구멍 14행8열구멍
+B-s29,기준 vs 3 보통,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s29,기준 vs 3 보통,platform_min,발판 최소 길이,soft,2,1 3 4 4 1 1 1 2 1 3 1,11,6,False,3행15열(1칸) 7행46열(1칸) 8행6열(1칸) 8행50열(1칸) 10행21열(1칸) 11행8열(1칸)
+B-s29,기준 vs 3 보통,platform_gap_min,발판 최소 간격,soft,2,3,1,0,True,
+B-s29,기준 vs 3 보통,platform_gap_max,발판 최대 간격,soft,6,3,1,0,True,
+B-s30,기준 vs 3 보통,width,맵 길이,hard,64,64,1,0,True,
+B-s30,기준 vs 3 보통,item,아이템 수,hard,8,7,1,1,False,차이 -1
+B-s30,기준 vs 3 보통,enemy,적 수,hard,8,2,1,1,False,차이 -6
+B-s30,기준 vs 3 보통,brick,벽돌 수,hard,22,15,1,1,False,차이 -7
+B-s30,기준 vs 3 보통,gap,구멍 칸 합계,hard,18,8,1,1,False,차이 -10
+B-s30,기준 vs 3 보통,pit_width,구멍 너비,hard,4~6,3 2 3,3,3,False,범위 밖: 3 2 3
+B-s30,기준 vs 3 보통,platform_max,발판 최대 길이,hard,4,4,13,0,True,
+B-s30,기준 vs 3 보통,safe_start,시작 안전 구역,hard,5,3,1,1,False,14행7열구멍 14행8열구멍 14행9열구멍
+B-s30,기준 vs 3 보통,reachable,클리어 가능,hard,가능,40,1,0,True,
+B-s30,기준 vs 3 보통,platform_min,발판 최소 길이,soft,2,1 1 1 3 1 4 3 3 1 1 1 1 1,13,9,False,3행17열(1칸) 3행54열(1칸) 6행12열(1칸) 6행54열(1칸) 9행54열(1칸) 9행59열(1칸) 9행62열(1칸) 10행4열(1칸) 10행47열(1칸)
+B-s30,기준 vs 3 보통,platform_gap_min,발판 최소 간격,soft,2,36 20 18 3 4 2,6,0,True,
+B-s30,기준 vs 3 보통,platform_gap_max,발판 최대 간격,soft,6,36 20 18 3 4 2,6,3,False,3행18열(36칸) 6행13열(20칸) 6행36열(18칸)
+B-s31,기준 vs 4 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s31,기준 vs 4 어려움,item,아이템 수,hard,4,7,1,1,False,차이 +3
+B-s31,기준 vs 4 어려움,enemy,적 수,hard,11,2,1,1,False,차이 -9
+B-s31,기준 vs 4 어려움,brick,벽돌 수,hard,18,15,1,1,False,차이 -3
+B-s31,기준 vs 4 어려움,gap,구멍 칸 합계,hard,21,12,1,1,False,차이 -9
+B-s31,기준 vs 4 어려움,pit_width,구멍 너비,hard,4~6,2 4 2 4,4,2,False,범위 밖: 2 2
+B-s31,기준 vs 4 어려움,platform_max,발판 최대 길이,hard,3,7,10,2,False,4행46열(5칸) 8행46열(7칸)
+B-s31,기준 vs 4 어려움,safe_start,시작 안전 구역,hard,4,2,1,1,False,14행6열구멍 14행7열구멍
+B-s31,기준 vs 4 어려움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s31,기준 vs 4 어려움,platform_gap_min,발판 최소 간격,soft,4,2 3 29 2 4,5,3,False,4행44열(2칸) 4행51열(3칸) 8행44열(2칸)
+B-s32,기준 vs 4 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s32,기준 vs 4 어려움,item,아이템 수,hard,4,7,1,1,False,차이 +3
+B-s32,기준 vs 4 어려움,enemy,적 수,hard,11,4,1,1,False,차이 -7
+B-s32,기준 vs 4 어려움,brick,벽돌 수,hard,18,15,1,1,False,차이 -3
+B-s32,기준 vs 4 어려움,gap,구멍 칸 합계,hard,21,16,1,1,False,차이 -5
+B-s32,기준 vs 4 어려움,pit_width,구멍 너비,hard,4~6,2 2 4 3 3 2,6,5,False,범위 밖: 2 2 3 3 2
+B-s32,기준 vs 4 어려움,platform_max,발판 최대 길이,hard,3,5,13,1,False,7행30열(5칸)
+B-s32,기준 vs 4 어려움,safe_start,시작 안전 구역,hard,4,2,1,1,False,14행7열구멍 14행8열구멍
+B-s32,기준 vs 4 어려움,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s32,기준 vs 4 어려움,platform_gap_min,발판 최소 간격,soft,4,9 29 10 12 28,5,0,True,
+B-s33,기준 vs 4 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s33,기준 vs 4 어려움,item,아이템 수,hard,4,6,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s33,기준 vs 4 어려움,enemy,적 수,hard,11,2,1,1,False,차이 -9
+B-s33,기준 vs 4 어려움,brick,벽돌 수,hard,18,14,1,1,False,차이 -4
+B-s33,기준 vs 4 어려움,gap,구멍 칸 합계,hard,21,12,1,1,False,차이 -9
+B-s33,기준 vs 4 어려움,pit_width,구멍 너비,hard,4~6,7 5,2,1,False,범위 밖: 7
+B-s33,기준 vs 4 어려움,platform_max,발판 최대 길이,hard,3,3,14,0,True,
+B-s33,기준 vs 4 어려움,safe_start,시작 안전 구역,hard,4,0,1,0,True,
+B-s33,기준 vs 4 어려움,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s33,기준 vs 4 어려움,platform_gap_min,발판 최소 간격,soft,4,3 3 9 5 2 6,6,3,False,5행53열(3칸) 6행41열(3칸) 9행42열(2칸)
+B-s34,기준 vs 4 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s34,기준 vs 4 어려움,item,아이템 수,hard,4,7,1,1,False,차이 +3
+B-s34,기준 vs 4 어려움,enemy,적 수,hard,11,3,1,1,False,차이 -8
+B-s34,기준 vs 4 어려움,brick,벽돌 수,hard,18,15,1,1,False,차이 -3
+B-s34,기준 vs 4 어려움,gap,구멍 칸 합계,hard,21,9,1,1,False,차이 -12
+B-s34,기준 vs 4 어려움,pit_width,구멍 너비,hard,4~6,4 2 3,3,2,False,범위 밖: 2 3
+B-s34,기준 vs 4 어려움,platform_max,발판 최대 길이,hard,3,4,15,1,False,6행59열(4칸)
+B-s34,기준 vs 4 어려움,safe_start,시작 안전 구역,hard,4,0,1,0,True,
+B-s34,기준 vs 4 어려움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s34,기준 vs 4 어려움,platform_gap_min,발판 최소 간격,soft,4,23 4 6 5 15 10 13,7,0,True,
+B-s35,기준 vs 4 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s35,기준 vs 4 어려움,item,아이템 수,hard,4,7,1,1,False,차이 +3
+B-s35,기준 vs 4 어려움,enemy,적 수,hard,11,2,1,1,False,차이 -9
+B-s35,기준 vs 4 어려움,brick,벽돌 수,hard,18,14,1,1,False,차이 -4
+B-s35,기준 vs 4 어려움,gap,구멍 칸 합계,hard,21,22,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s35,기준 vs 4 어려움,pit_width,구멍 너비,hard,4~6,5 13 4,3,1,False,범위 밖: 13
+B-s35,기준 vs 4 어려움,platform_max,발판 최대 길이,hard,3,4,12,1,False,5행14열(4칸)
+B-s35,기준 vs 4 어려움,safe_start,시작 안전 구역,hard,4,2,1,1,False,14행6열구멍 14행7열구멍
+B-s35,기준 vs 4 어려움,reachable,클리어 가능,hard,가능,41,1,0,True,
+B-s35,기준 vs 4 어려움,platform_gap_min,발판 최소 간격,soft,4,21 7 14 2,4,1,False,9행39열(2칸)
+B-s36,기준 vs 4 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s36,기준 vs 4 어려움,item,아이템 수,hard,4,7,1,1,False,차이 +3
+B-s36,기준 vs 4 어려움,enemy,적 수,hard,11,7,1,1,False,차이 -4
+B-s36,기준 vs 4 어려움,brick,벽돌 수,hard,18,15,1,1,False,차이 -3
+B-s36,기준 vs 4 어려움,gap,구멍 칸 합계,hard,21,4,1,1,False,차이 -17
+B-s36,기준 vs 4 어려움,pit_width,구멍 너비,hard,4~6,2 2,2,2,False,범위 밖: 2 2
+B-s36,기준 vs 4 어려움,platform_max,발판 최대 길이,hard,3,5,10,2,False,6행58열(5칸) 10행34열(5칸)
+B-s36,기준 vs 4 어려움,safe_start,시작 안전 구역,hard,4,0,1,0,True,
+B-s36,기준 vs 4 어려움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s36,기준 vs 4 어려움,platform_gap_min,발판 최소 간격,soft,4,14 12 2,3,1,False,10행39열(2칸)
+B-s37,기준 vs 4 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s37,기준 vs 4 어려움,item,아이템 수,hard,4,7,1,1,False,차이 +3
+B-s37,기준 vs 4 어려움,enemy,적 수,hard,11,5,1,1,False,차이 -6
+B-s37,기준 vs 4 어려움,brick,벽돌 수,hard,18,15,1,1,False,차이 -3
+B-s37,기준 vs 4 어려움,gap,구멍 칸 합계,hard,21,26,1,1,False,차이 +5
+B-s37,기준 vs 4 어려움,pit_width,구멍 너비,hard,4~6,4 7 13 2,4,3,False,범위 밖: 7 13 2
+B-s37,기준 vs 4 어려움,platform_max,발판 최대 길이,hard,3,5,10,2,False,7행59열(4칸) 9행42열(5칸)
+B-s37,기준 vs 4 어려움,safe_start,시작 안전 구역,hard,4,2,1,1,False,14행7열구멍 14행8열구멍
+B-s37,기준 vs 4 어려움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s37,기준 vs 4 어려움,platform_gap_min,발판 최소 간격,soft,4,2 2 21 5 2,5,3,False,4행54열(2칸) 7행29열(2칸) 9행47열(2칸)
+B-s38,기준 vs 4 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s38,기준 vs 4 어려움,item,아이템 수,hard,4,7,1,1,False,차이 +3
+B-s38,기준 vs 4 어려움,enemy,적 수,hard,11,4,1,1,False,차이 -7
+B-s38,기준 vs 4 어려움,brick,벽돌 수,hard,18,15,1,1,False,차이 -3
+B-s38,기준 vs 4 어려움,gap,구멍 칸 합계,hard,21,0,1,1,False,차이 -21
+B-s38,기준 vs 4 어려움,pit_width,구멍 너비,hard,4~6,-,0,0,True,
+B-s38,기준 vs 4 어려움,platform_max,발판 최대 길이,hard,3,3,16,0,True,
+B-s38,기준 vs 4 어려움,safe_start,시작 안전 구역,hard,4,1,1,1,False,13행7열적
+B-s38,기준 vs 4 어려움,reachable,클리어 가능,hard,가능,37,1,0,True,
+B-s38,기준 vs 4 어려움,platform_gap_min,발판 최소 간격,soft,4,26 13 13 5 18 4 3 2 11,9,2,False,6행49열(3칸) 6행54열(2칸)
+B-s39,기준 vs 4 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s39,기준 vs 4 어려움,item,아이템 수,hard,4,7,1,1,False,차이 +3
+B-s39,기준 vs 4 어려움,enemy,적 수,hard,11,2,1,1,False,차이 -9
+B-s39,기준 vs 4 어려움,brick,벽돌 수,hard,18,15,1,1,False,차이 -3
+B-s39,기준 vs 4 어려움,gap,구멍 칸 합계,hard,21,6,1,1,False,차이 -15
+B-s39,기준 vs 4 어려움,pit_width,구멍 너비,hard,4~6,2 2 2,3,3,False,범위 밖: 2 2 2
+B-s39,기준 vs 4 어려움,platform_max,발판 최대 길이,hard,3,4,14,1,False,6행17열(4칸)
+B-s39,기준 vs 4 어려움,safe_start,시작 안전 구역,hard,4,0,1,0,True,
+B-s39,기준 vs 4 어려움,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s39,기준 vs 4 어려움,platform_gap_min,발판 최소 간격,soft,4,10 5 2 6,4,1,False,7행56열(2칸)
+B-s40,기준 vs 4 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s40,기준 vs 4 어려움,item,아이템 수,hard,4,7,1,1,False,차이 +3
+B-s40,기준 vs 4 어려움,enemy,적 수,hard,11,3,1,1,False,차이 -8
+B-s40,기준 vs 4 어려움,brick,벽돌 수,hard,18,15,1,1,False,차이 -3
+B-s40,기준 vs 4 어려움,gap,구멍 칸 합계,hard,21,9,1,1,False,차이 -12
+B-s40,기준 vs 4 어려움,pit_width,구멍 너비,hard,4~6,2 7,2,2,False,범위 밖: 2 7
+B-s40,기준 vs 4 어려움,platform_max,발판 최대 길이,hard,3,3,15,0,True,
+B-s40,기준 vs 4 어려움,safe_start,시작 안전 구역,hard,4,0,1,0,True,
+B-s40,기준 vs 4 어려움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s40,기준 vs 4 어려움,platform_gap_min,발판 최소 간격,soft,4,25 3 20 21 5 8 7,7,1,False,4행53열(3칸)
+B-s41,기준 vs 5 아주 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s41,기준 vs 5 아주 어려움,item,아이템 수,hard,2,7,1,1,False,차이 +5
+B-s41,기준 vs 5 아주 어려움,enemy,적 수,hard,12,3,1,1,False,차이 -9
+B-s41,기준 vs 5 아주 어려움,brick,벽돌 수,hard,16,15,1,1,False,차이 -1
+B-s41,기준 vs 5 아주 어려움,gap,구멍 칸 합계,hard,19,6,1,1,False,차이 -13
+B-s41,기준 vs 5 아주 어려움,pit_width,구멍 너비,hard,4~6,2 2 2,3,3,False,범위 밖: 2 2 2
+B-s41,기준 vs 5 아주 어려움,platform_max,발판 최대 길이,hard,2,9,6,2,False,5행29열(8칸) 6행49열(9칸)
+B-s41,기준 vs 5 아주 어려움,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s41,기준 vs 5 아주 어려움,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s41,기준 vs 5 아주 어려움,platform_gap_min,발판 최소 간격,soft,5,3 2 3,3,3,False,5행37열(3칸) 5행41열(2칸) 6행58열(3칸)
+B-s42,기준 vs 5 아주 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s42,기준 vs 5 아주 어려움,item,아이템 수,hard,2,7,1,1,False,차이 +5
+B-s42,기준 vs 5 아주 어려움,enemy,적 수,hard,12,7,1,1,False,차이 -5
+B-s42,기준 vs 5 아주 어려움,brick,벽돌 수,hard,16,15,1,1,False,차이 -1
+B-s42,기준 vs 5 아주 어려움,gap,구멍 칸 합계,hard,19,4,1,1,False,차이 -15
+B-s42,기준 vs 5 아주 어려움,pit_width,구멍 너비,hard,4~6,2 2,2,2,False,범위 밖: 2 2
+B-s42,기준 vs 5 아주 어려움,platform_max,발판 최대 길이,hard,2,3,16,2,False,6행27열(3칸) 9행23열(3칸)
+B-s42,기준 vs 5 아주 어려움,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s42,기준 vs 5 아주 어려움,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s42,기준 vs 5 아주 어려움,platform_gap_min,발판 최소 간격,soft,5,10 13 14 2,4,1,False,11행32열(2칸)
+B-s43,기준 vs 5 아주 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s43,기준 vs 5 아주 어려움,item,아이템 수,hard,2,7,1,1,False,차이 +5
+B-s43,기준 vs 5 아주 어려움,enemy,적 수,hard,12,3,1,1,False,차이 -9
+B-s43,기준 vs 5 아주 어려움,brick,벽돌 수,hard,16,15,1,1,False,차이 -1
+B-s43,기준 vs 5 아주 어려움,gap,구멍 칸 합계,hard,19,16,1,1,False,차이 -3
+B-s43,기준 vs 5 아주 어려움,pit_width,구멍 너비,hard,4~6,8 2 2 4,4,3,False,범위 밖: 8 2 2
+B-s43,기준 vs 5 아주 어려움,platform_max,발판 최대 길이,hard,2,7,11,2,False,3행46열(4칸) 6행53열(7칸)
+B-s43,기준 vs 5 아주 어려움,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s43,기준 vs 5 아주 어려움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s43,기준 vs 5 아주 어려움,platform_gap_min,발판 최소 간격,soft,5,2 26 2 4 5 23,6,3,False,6행60열(2칸) 7행41열(2칸) 7행44열(4칸)
+B-s44,기준 vs 5 아주 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s44,기준 vs 5 아주 어려움,item,아이템 수,hard,2,7,1,1,False,차이 +5
+B-s44,기준 vs 5 아주 어려움,enemy,적 수,hard,12,4,1,1,False,차이 -8
+B-s44,기준 vs 5 아주 어려움,brick,벽돌 수,hard,16,15,1,1,False,차이 -1
+B-s44,기준 vs 5 아주 어려움,gap,구멍 칸 합계,hard,19,18,1,1,False,차이 -1
+B-s44,기준 vs 5 아주 어려움,pit_width,구멍 너비,hard,4~6,2 10 6,3,2,False,범위 밖: 2 10
+B-s44,기준 vs 5 아주 어려움,platform_max,발판 최대 길이,hard,2,3,16,3,False,6행59열(3칸) 10행56열(3칸) 12행24열(3칸)
+B-s44,기준 vs 5 아주 어려움,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s44,기준 vs 5 아주 어려움,reachable,클리어 가능,hard,가능,40,1,0,True,
+B-s44,기준 vs 5 아주 어려움,platform_gap_min,발판 최소 간격,soft,5,7 27 6 12 4,5,1,False,10행52열(4칸)
+B-s45,기준 vs 5 아주 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s45,기준 vs 5 아주 어려움,item,아이템 수,hard,2,7,1,1,False,차이 +5
+B-s45,기준 vs 5 아주 어려움,enemy,적 수,hard,12,2,1,1,False,차이 -10
+B-s45,기준 vs 5 아주 어려움,brick,벽돌 수,hard,16,15,1,1,False,차이 -1
+B-s45,기준 vs 5 아주 어려움,gap,구멍 칸 합계,hard,19,7,1,1,False,차이 -12
+B-s45,기준 vs 5 아주 어려움,pit_width,구멍 너비,hard,4~6,5 2,2,1,False,범위 밖: 2
+B-s45,기준 vs 5 아주 어려움,platform_max,발판 최대 길이,hard,2,4,12,3,False,6행17열(3칸) 6행55열(4칸) 11행51열(4칸)
+B-s45,기준 vs 5 아주 어려움,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s45,기준 vs 5 아주 어려움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s45,기준 vs 5 아주 어려움,platform_gap_min,발판 최소 간격,soft,5,5 24 3 2 17 2,6,3,False,6행52열(3칸) 6행59열(2칸) 11행55열(2칸)
+B-s46,기준 vs 5 아주 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s46,기준 vs 5 아주 어려움,item,아이템 수,hard,2,7,1,1,False,차이 +5
+B-s46,기준 vs 5 아주 어려움,enemy,적 수,hard,12,2,1,1,False,차이 -10
+B-s46,기준 vs 5 아주 어려움,brick,벽돌 수,hard,16,15,1,1,False,차이 -1
+B-s46,기준 vs 5 아주 어려움,gap,구멍 칸 합계,hard,19,13,1,1,False,차이 -6
+B-s46,기준 vs 5 아주 어려움,pit_width,구멍 너비,hard,4~6,9 2 2,3,3,False,범위 밖: 9 2 2
+B-s46,기준 vs 5 아주 어려움,platform_max,발판 최대 길이,hard,2,5,13,2,False,6행51열(5칸) 12행20열(5칸)
+B-s46,기준 vs 5 아주 어려움,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s46,기준 vs 5 아주 어려움,reachable,클리어 가능,hard,가능,40,1,0,True,
+B-s46,기준 vs 5 아주 어려움,platform_gap_min,발판 최소 간격,soft,5,5 2 24 24 3,5,2,False,6행9열(2칸) 8행23열(3칸)
+B-s47,기준 vs 5 아주 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s47,기준 vs 5 아주 어려움,item,아이템 수,hard,2,7,1,1,False,차이 +5
+B-s47,기준 vs 5 아주 어려움,enemy,적 수,hard,12,2,1,1,False,차이 -10
+B-s47,기준 vs 5 아주 어려움,brick,벽돌 수,hard,16,15,1,1,False,차이 -1
+B-s47,기준 vs 5 아주 어려움,gap,구멍 칸 합계,hard,19,6,1,1,False,차이 -13
+B-s47,기준 vs 5 아주 어려움,pit_width,구멍 너비,hard,4~6,2 2 2,3,3,False,범위 밖: 2 2 2
+B-s47,기준 vs 5 아주 어려움,platform_max,발판 최대 길이,hard,2,3,15,2,False,8행55열(3칸) 9행23열(3칸)
+B-s47,기준 vs 5 아주 어려움,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s47,기준 vs 5 아주 어려움,reachable,클리어 가능,hard,가능,37,1,0,True,
+B-s47,기준 vs 5 아주 어려움,platform_gap_min,발판 최소 간격,soft,5,3 3 4 18 4 3 8 20,8,5,False,5행46열(3칸) 5행50열(3칸) 6행38열(4칸) 8행47열(4칸) 8행52열(3칸)
+B-s48,기준 vs 5 아주 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s48,기준 vs 5 아주 어려움,item,아이템 수,hard,2,7,1,1,False,차이 +5
+B-s48,기준 vs 5 아주 어려움,enemy,적 수,hard,12,2,1,1,False,차이 -10
+B-s48,기준 vs 5 아주 어려움,brick,벽돌 수,hard,16,15,1,1,False,차이 -1
+B-s48,기준 vs 5 아주 어려움,gap,구멍 칸 합계,hard,19,5,1,1,False,차이 -14
+B-s48,기준 vs 5 아주 어려움,pit_width,구멍 너비,hard,4~6,5,1,0,True,
+B-s48,기준 vs 5 아주 어려움,platform_max,발판 최대 길이,hard,2,2,19,0,True,
+B-s48,기준 vs 5 아주 어려움,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s48,기준 vs 5 아주 어려움,reachable,클리어 가능,hard,가능,42,1,0,True,
+B-s48,기준 vs 5 아주 어려움,platform_gap_min,발판 최소 간격,soft,5,6 2 15 11 13 6 36 14 16 10 5,11,1,False,4행35열(2칸)
+B-s49,기준 vs 5 아주 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s49,기준 vs 5 아주 어려움,item,아이템 수,hard,2,7,1,1,False,차이 +5
+B-s49,기준 vs 5 아주 어려움,enemy,적 수,hard,12,2,1,1,False,차이 -10
+B-s49,기준 vs 5 아주 어려움,brick,벽돌 수,hard,16,15,1,1,False,차이 -1
+B-s49,기준 vs 5 아주 어려움,gap,구멍 칸 합계,hard,19,13,1,1,False,차이 -6
+B-s49,기준 vs 5 아주 어려움,pit_width,구멍 너비,hard,4~6,4 2 3 2 2,5,4,False,범위 밖: 2 3 2 2
+B-s49,기준 vs 5 아주 어려움,platform_max,발판 최대 길이,hard,2,7,12,2,False,6행16열(7칸) 6행30열(3칸)
+B-s49,기준 vs 5 아주 어려움,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s49,기준 vs 5 아주 어려움,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s49,기준 vs 5 아주 어려움,platform_gap_min,발판 최소 간격,soft,5,11 3 7 21,4,1,False,5행39열(3칸)
+B-s50,기준 vs 5 아주 어려움,width,맵 길이,hard,64,64,1,0,True,
+B-s50,기준 vs 5 아주 어려움,item,아이템 수,hard,2,7,1,1,False,차이 +5
+B-s50,기준 vs 5 아주 어려움,enemy,적 수,hard,12,2,1,1,False,차이 -10
+B-s50,기준 vs 5 아주 어려움,brick,벽돌 수,hard,16,15,1,1,False,차이 -1
+B-s50,기준 vs 5 아주 어려움,gap,구멍 칸 합계,hard,19,9,1,1,False,차이 -10
+B-s50,기준 vs 5 아주 어려움,pit_width,구멍 너비,hard,4~6,7 2,2,2,False,범위 밖: 7 2
+B-s50,기준 vs 5 아주 어려움,platform_max,발판 최대 길이,hard,2,4,10,5,False,4행39열(3칸) 4행59열(4칸) 8행39열(4칸) 8행56열(3칸) 12행21열(3칸)
+B-s50,기준 vs 5 아주 어려움,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s50,기준 vs 5 아주 어려움,reachable,클리어 가능,hard,가능,42,1,0,True,
+B-s50,기준 vs 5 아주 어려움,platform_gap_min,발판 최소 간격,soft,5,17 13 2 5,4,1,False,8행59열(2칸)
+B-s51,기준 vs 6 한계,width,맵 길이,hard,64,64,1,0,True,
+B-s51,기준 vs 6 한계,item,아이템 수,hard,0,7,1,1,False,차이 +7
+B-s51,기준 vs 6 한계,enemy,적 수,hard,13,7,1,1,False,차이 -6
+B-s51,기준 vs 6 한계,brick,벽돌 수,hard,14,15,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s51,기준 vs 6 한계,gap,구멍 칸 합계,hard,21,0,1,1,False,차이 -21
+B-s51,기준 vs 6 한계,pit_width,구멍 너비,hard,4~6,-,0,0,True,
+B-s51,기준 vs 6 한계,platform_max,발판 최대 길이,hard,2,5,13,3,False,5행16열(5칸) 6행45열(3칸) 9행53열(3칸)
+B-s51,기준 vs 6 한계,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s51,기준 vs 6 한계,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s51,기준 vs 6 한계,platform_gap_min,발판 최소 간격,soft,6,37 3 2,3,2,False,5행59열(3칸) 6행48열(2칸)
+B-s52,기준 vs 6 한계,width,맵 길이,hard,64,64,1,0,True,
+B-s52,기준 vs 6 한계,item,아이템 수,hard,0,7,1,1,False,차이 +7
+B-s52,기준 vs 6 한계,enemy,적 수,hard,13,2,1,1,False,차이 -11
+B-s52,기준 vs 6 한계,brick,벽돌 수,hard,14,15,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s52,기준 vs 6 한계,gap,구멍 칸 합계,hard,21,9,1,1,False,차이 -12
+B-s52,기준 vs 6 한계,pit_width,구멍 너비,hard,4~6,3 2 4,3,2,False,범위 밖: 3 2
+B-s52,기준 vs 6 한계,platform_max,발판 최대 길이,hard,2,3,15,2,False,5행8열(3칸) 6행3열(3칸)
+B-s52,기준 vs 6 한계,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s52,기준 vs 6 한계,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s52,기준 vs 6 한계,platform_gap_min,발판 최소 간격,soft,6,4 3 13 2 2,5,4,False,3행53열(4칸) 5행11열(3칸) 9행4열(2칸) 9행53열(2칸)
+B-s53,기준 vs 6 한계,width,맵 길이,hard,64,64,1,0,True,
+B-s53,기준 vs 6 한계,item,아이템 수,hard,0,7,1,1,False,차이 +7
+B-s53,기준 vs 6 한계,enemy,적 수,hard,13,5,1,1,False,차이 -8
+B-s53,기준 vs 6 한계,brick,벽돌 수,hard,14,15,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s53,기준 vs 6 한계,gap,구멍 칸 합계,hard,21,2,1,1,False,차이 -19
+B-s53,기준 vs 6 한계,pit_width,구멍 너비,hard,4~6,2,1,1,False,범위 밖: 2
+B-s53,기준 vs 6 한계,platform_max,발판 최대 길이,hard,2,4,14,3,False,6행49열(4칸) 7행40열(4칸) 8행30열(3칸)
+B-s53,기준 vs 6 한계,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s53,기준 vs 6 한계,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s53,기준 vs 6 한계,platform_gap_min,발판 최소 간격,soft,6,6 14 2 8 13 39,6,1,False,6행47열(2칸)
+B-s54,기준 vs 6 한계,width,맵 길이,hard,64,64,1,0,True,
+B-s54,기준 vs 6 한계,item,아이템 수,hard,0,7,1,1,False,차이 +7
+B-s54,기준 vs 6 한계,enemy,적 수,hard,13,2,1,1,False,차이 -11
+B-s54,기준 vs 6 한계,brick,벽돌 수,hard,14,14,1,0,True,
+B-s54,기준 vs 6 한계,gap,구멍 칸 합계,hard,21,6,1,1,False,차이 -15
+B-s54,기준 vs 6 한계,pit_width,구멍 너비,hard,4~6,2 2 2,3,3,False,범위 밖: 2 2 2
+B-s54,기준 vs 6 한계,platform_max,발판 최대 길이,hard,2,6,11,2,False,5행22열(5칸) 6행48열(6칸)
+B-s54,기준 vs 6 한계,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s54,기준 vs 6 한계,reachable,클리어 가능,hard,가능,40,1,0,True,
+B-s54,기준 vs 6 한계,platform_gap_min,발판 최소 간격,soft,6,7 2 2 20,4,2,False,6행46열(2칸) 6행54열(2칸)
+B-s55,기준 vs 6 한계,width,맵 길이,hard,64,64,1,0,True,
+B-s55,기준 vs 6 한계,item,아이템 수,hard,0,7,1,1,False,차이 +7
+B-s55,기준 vs 6 한계,enemy,적 수,hard,13,2,1,1,False,차이 -11
+B-s55,기준 vs 6 한계,brick,벽돌 수,hard,14,15,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s55,기준 vs 6 한계,gap,구멍 칸 합계,hard,21,11,1,1,False,차이 -10
+B-s55,기준 vs 6 한계,pit_width,구멍 너비,hard,4~6,2 7 2,3,3,False,범위 밖: 2 7 2
+B-s55,기준 vs 6 한계,platform_max,발판 최대 길이,hard,2,4,11,4,False,6행48열(3칸) 6행59열(4칸) 7행20열(4칸) 10행53열(3칸)
+B-s55,기준 vs 6 한계,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s55,기준 vs 6 한계,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s55,기준 vs 6 한계,platform_gap_min,발판 최소 간격,soft,6,2 2 2 19 2,5,4,False,6행51열(2칸) 6행54열(2칸) 6행57열(2칸) 10행56열(2칸)
+B-s56,기준 vs 6 한계,width,맵 길이,hard,64,64,1,0,True,
+B-s56,기준 vs 6 한계,item,아이템 수,hard,0,7,1,1,False,차이 +7
+B-s56,기준 vs 6 한계,enemy,적 수,hard,13,2,1,1,False,차이 -11
+B-s56,기준 vs 6 한계,brick,벽돌 수,hard,14,15,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s56,기준 vs 6 한계,gap,구멍 칸 합계,hard,21,9,1,1,False,차이 -12
+B-s56,기준 vs 6 한계,pit_width,구멍 너비,hard,4~6,2 2 3 2,4,4,False,범위 밖: 2 2 3 2
+B-s56,기준 vs 6 한계,platform_max,발판 최대 길이,hard,2,3,15,2,False,8행22열(3칸) 9행43열(3칸)
+B-s56,기준 vs 6 한계,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s56,기준 vs 6 한계,reachable,클리어 가능,hard,가능,38,1,0,True,
+B-s56,기준 vs 6 한계,platform_gap_min,발판 최소 간격,soft,6,3 14 10 3 24 46 35,7,2,False,4행41열(3칸) 5행21열(3칸)
+B-s57,기준 vs 6 한계,width,맵 길이,hard,64,64,1,0,True,
+B-s57,기준 vs 6 한계,item,아이템 수,hard,0,7,1,1,False,차이 +7
+B-s57,기준 vs 6 한계,enemy,적 수,hard,13,3,1,1,False,차이 -10
+B-s57,기준 vs 6 한계,brick,벽돌 수,hard,14,15,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s57,기준 vs 6 한계,gap,구멍 칸 합계,hard,21,11,1,1,False,차이 -10
+B-s57,기준 vs 6 한계,pit_width,구멍 너비,hard,4~6,5 3 3,3,2,False,범위 밖: 3 3
+B-s57,기준 vs 6 한계,platform_max,발판 최대 길이,hard,2,7,11,2,False,7행52열(7칸) 11행51열(5칸)
+B-s57,기준 vs 6 한계,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s57,기준 vs 6 한계,reachable,클리어 가능,hard,가능,41,1,0,True,
+B-s57,기준 vs 6 한계,platform_gap_min,발판 최소 간격,soft,6,15 14,2,0,True,
+B-s58,기준 vs 6 한계,width,맵 길이,hard,64,64,1,0,True,
+B-s58,기준 vs 6 한계,item,아이템 수,hard,0,7,1,1,False,차이 +7
+B-s58,기준 vs 6 한계,enemy,적 수,hard,13,3,1,1,False,차이 -10
+B-s58,기준 vs 6 한계,brick,벽돌 수,hard,14,15,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s58,기준 vs 6 한계,gap,구멍 칸 합계,hard,21,7,1,1,False,차이 -14
+B-s58,기준 vs 6 한계,pit_width,구멍 너비,hard,4~6,2 3 2,3,3,False,범위 밖: 2 3 2
+B-s58,기준 vs 6 한계,platform_max,발판 최대 길이,hard,2,4,16,1,False,9행55열(4칸)
+B-s58,기준 vs 6 한계,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s58,기준 vs 6 한계,reachable,클리어 가능,hard,가능,41,1,0,True,
+B-s58,기준 vs 6 한계,platform_gap_min,발판 최소 간격,soft,6,8 11 2 2 21 8 2 4,8,4,False,4행39열(2칸) 5행49열(2칸) 9행48열(2칸) 9행51열(4칸)
+B-s59,기준 vs 6 한계,width,맵 길이,hard,64,64,1,0,True,
+B-s59,기준 vs 6 한계,item,아이템 수,hard,0,7,1,1,False,차이 +7
+B-s59,기준 vs 6 한계,enemy,적 수,hard,13,2,1,1,False,차이 -11
+B-s59,기준 vs 6 한계,brick,벽돌 수,hard,14,13,1,1,False,차이 -1
+B-s59,기준 vs 6 한계,gap,구멍 칸 합계,hard,21,11,1,1,False,차이 -10
+B-s59,기준 vs 6 한계,pit_width,구멍 너비,hard,4~6,7 2 2,3,3,False,범위 밖: 7 2 2
+B-s59,기준 vs 6 한계,platform_max,발판 최대 길이,hard,2,3,13,2,False,5행7열(3칸) 6행60열(3칸)
+B-s59,기준 vs 6 한계,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s59,기준 vs 6 한계,reachable,클리어 가능,hard,가능,37,1,0,True,
+B-s59,기준 vs 6 한계,platform_gap_min,발판 최소 간격,soft,6,18 13 5 13 27 6,6,1,False,6행13열(5칸)
+B-s60,기준 vs 6 한계,width,맵 길이,hard,64,64,1,0,True,
+B-s60,기준 vs 6 한계,item,아이템 수,hard,0,7,1,1,False,차이 +7
+B-s60,기준 vs 6 한계,enemy,적 수,hard,13,2,1,1,False,차이 -11
+B-s60,기준 vs 6 한계,brick,벽돌 수,hard,14,15,1,1,False,정확한 수가 아님. 앱이 +2까지 허용해 다시 푼 결과로 보임
+B-s60,기준 vs 6 한계,gap,구멍 칸 합계,hard,21,2,1,1,False,차이 -19
+B-s60,기준 vs 6 한계,pit_width,구멍 너비,hard,4~6,2,1,1,False,범위 밖: 2
+B-s60,기준 vs 6 한계,platform_max,발판 최대 길이,hard,2,6,14,2,False,9행30열(6칸) 9행49열(3칸)
+B-s60,기준 vs 6 한계,safe_start,시작 안전 구역,hard,2,0,1,0,True,
+B-s60,기준 vs 6 한계,reachable,클리어 가능,hard,가능,39,1,0,True,
+B-s60,기준 vs 6 한계,platform_gap_min,발판 최소 간격,soft,6,5 23 2 21 6 7 5,7,3,False,3행27열(5칸) 5행60열(2칸) 9행44열(5칸)

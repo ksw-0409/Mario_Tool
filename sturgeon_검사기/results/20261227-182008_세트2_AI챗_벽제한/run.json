@@ -1,0 +1,22 @@
+{
+ "time": "2026-12-27 18:20:08",
+ "command": "check_maps.py maps/20261227-181853_세트2_AI챗_설정재사용 --name 세트2_AI챗_벽제한",
+ "maps_input": [
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261227-181853_세트2_AI챗_설정재사용"
+ ],
+ "params": "맵마다 <이름>.params.json",
+ "unity": "",
+ "total": {
+  "maps": 20,
+  "hard_checks": 122,
+  "hard_passed": 122,
+  "hard_rate": 1.0,
+  "maps_all_hard_passed": 20,
+  "soft_items": 135,
+  "soft_violations": 0,
+  "soft_rate": 0.0,
+  "hard_met": true,
+  "soft_met": true
+ },
+ "notices": []
+}

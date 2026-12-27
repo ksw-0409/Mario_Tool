@@ -1,0 +1,22 @@
+{
+ "time": "2026-12-27 18:20:13",
+ "command": "check_maps.py maps/20261227-181852_세트4_구간잠금 --name 세트4_구간잠금_벽제한",
+ "maps_input": [
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261227-181852_세트4_구간잠금"
+ ],
+ "params": "맵마다 <이름>.params.json",
+ "unity": "",
+ "total": {
+  "maps": 12,
+  "hard_checks": 104,
+  "hard_passed": 104,
+  "hard_rate": 1.0,
+  "maps_all_hard_passed": 12,
+  "soft_items": 136,
+  "soft_violations": 1,
+  "soft_rate": 0.0074,
+  "hard_met": true,
+  "soft_met": true
+ },
+ "notices": []
+}

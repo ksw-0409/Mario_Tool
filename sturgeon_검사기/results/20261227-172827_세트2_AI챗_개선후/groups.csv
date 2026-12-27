@@ -1,0 +1,2 @@
+﻿group,maps,hard_checks,hard_passed,hard_rate,soft_items,soft_violations,soft_rate,mean_cols,mean_item,mean_enemy,mean_brick,mean_pipe,mean_block,mean_gap,mean_pits,mean_platforms,mean_platform_mean,mean_platform_gap_mean,mean_fall_zone_ratio,mean_path_moves
+AI 챗,20,122,122,1.0,135,0,0.0,64.0,8.4,6.9,20.2,1.5,29.5,9.75,2.2,11.0,2.982,6.118,0.152,38.95

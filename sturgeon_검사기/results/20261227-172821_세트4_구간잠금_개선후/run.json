@@ -1,0 +1,22 @@
+{
+ "time": "2026-12-27 17:28:21",
+ "command": "check_maps.py maps/20261227-172721_세트4_구간잠금 --name 세트4_구간잠금_개선후",
+ "maps_input": [
+  "C:\\Myproject\\Mario_tool\\sturgeon_검사기\\maps\\20261227-172721_세트4_구간잠금"
+ ],
+ "params": "맵마다 <이름>.params.json",
+ "unity": "",
+ "total": {
+  "maps": 12,
+  "hard_checks": 104,
+  "hard_passed": 104,
+  "hard_rate": 1.0,
+  "maps_all_hard_passed": 12,
+  "soft_items": 130,
+  "soft_violations": 2,
+  "soft_rate": 0.0154,
+  "hard_met": true,
+  "soft_met": true
+ },
+ "notices": []
+}
