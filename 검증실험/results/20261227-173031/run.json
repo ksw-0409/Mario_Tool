@@ -1,0 +1,49 @@
+{
+ "sets": [
+  {
+   "set": "세트1 난이도",
+   "short": "세트1\n난이도",
+   "maps": "../sturgeon_검사기/maps/20261218-215554_세트1_난이도",
+   "static": "../sturgeon_검사기/results/20261218-215826_세트1_난이도",
+   "dynamic": "../MarioAI/experiments/20261218-215926_세트1_난이도",
+   "by_level": {
+    "L1": "1 아주 쉬움",
+    "L2": "2 쉬움",
+    "L3": "3 보통",
+    "L4": "4 어려움",
+    "L5": "5 아주 어려움",
+    "L6": "6 한계"
+   }
+  },
+  {
+   "set": "세트2 AI 챗",
+   "short": "세트2\nAI 챗",
+   "maps": "../sturgeon_검사기/maps/20261218-222548_세트2_AI챗",
+   "static": "../sturgeon_검사기/results/20261218-222951_세트2_AI챗",
+   "dynamic": "../MarioAI/experiments/20261218-225600_세트2_AI챗"
+  },
+  {
+   "set": "세트3 기준 Sturgeon",
+   "short": "세트3\n기준",
+   "maps": "../sturgeon_검사기/maps/20261218-215554_세트3_기준Sturgeon",
+   "static": "../sturgeon_검사기/results/20261218-215711_세트3_기준Sturgeon",
+   "dynamic": "../MarioAI/experiments/20261218-221920_세트3_기준Sturgeon"
+  },
+  {
+   "set": "세트4 구간 잠금",
+   "short": "세트4\n잠금",
+   "maps": "../sturgeon_검사기/maps/20261218-215846_세트4_구간잠금",
+   "static": "../sturgeon_검사기/results/20261218-215907_세트4_구간잠금",
+   "dynamic": "../MarioAI/experiments/20261218-224936_세트4_구간잠금",
+   "lock_check": "../sturgeon_검사기/maps/20261218-215846_세트4_구간잠금/lock_check.csv"
+  }
+ ],
+ "figures": [
+  "paper\\fig1_static_by_set.pdf",
+  "paper\\fig1_static_by_set.png",
+  "paper\\fig2_dynamic_by_set.pdf",
+  "paper\\fig2_dynamic_by_set.png",
+  "paper\\fig3_difficulty_levels.pdf",
+  "paper\\fig3_difficulty_levels.png"
+ ]
+}

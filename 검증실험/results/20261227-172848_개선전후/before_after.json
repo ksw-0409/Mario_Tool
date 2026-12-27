@@ -1,0 +1,5 @@
+[
+ {"set": "난이도 세트", "before": "../sturgeon_검사기/results/20261218-215826_세트1_난이도", "after": "../sturgeon_검사기/results/20261227-171748_세트1_난이도_개선최종", "by_level": true},
+ {"set": "AI 챗 세트", "before": "../sturgeon_검사기/results/20261218-222951_세트2_AI챗", "after": "../sturgeon_검사기/results/20261227-172827_세트2_AI챗_개선후"},
+ {"set": "구간 잠금 세트", "before": "../sturgeon_검사기/results/20261218-215907_세트4_구간잠금", "after": "../sturgeon_검사기/results/20261227-172821_세트4_구간잠금_개선후"}
+]

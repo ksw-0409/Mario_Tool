@@ -1,0 +1,29 @@
+{
+ "versions": [
+  "탐색 개선",
+  "탐색 개선 + 벽 제한"
+ ],
+ "sets": [
+  {
+   "set": "난이도 세트",
+   "dynamic": [
+    "../MarioAI/experiments/20261227-173946_세트1_난이도_개선후",
+    "../MarioAI/experiments/20261227-182026_세트1_난이도_벽제한"
+   ]
+  },
+  {
+   "set": "AI 챗 세트",
+   "dynamic": [
+    "../MarioAI/experiments/20261227-173946_세트2_AI챗_개선후",
+    "../MarioAI/experiments/20261227-182026_세트2_AI챗_벽제한"
+   ]
+  },
+  {
+   "set": "구간 잠금 세트",
+   "dynamic": [
+    "../MarioAI/experiments/20261227-173946_세트4_구간잠금_개선후",
+    "../MarioAI/experiments/20261227-182026_세트4_구간잠금_벽제한"
+   ]
+  }
+ ]
+}
